@@ -1,0 +1,120 @@
+/* ============================================================
+   Illustrations : figures des leçons et questions illustrées.
+   Sources : PEP, présentation équipe du 02/11, IN 333, fiche mémo sweep,
+   photos du projet. Images dans img/ (cliquer pour agrandir).
+   ============================================================ */
+window.APP = window.APP || {};
+
+/* Petits dessins vectoriels réutilisables (questions et leçons) */
+APP.SVG = {
+  travaux: '<svg viewBox="0 0 120 108" xmlns="http://www.w3.org/2000/svg"><path d="M60 6 L114 100 H6 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><circle cx="54" cy="44" r="6"/><path d="M50 52 l-10 22 h8 l6-12 8 6 2 18 h7 l-3-22 -10-10z M30 84 h52 l-8-8 h-36z" fill="#111"/></svg>',
+  v60: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="54" fill="#fff" stroke="#d62828" stroke-width="12"/><text x="60" y="78" font-family="Arial,sans-serif" font-weight="700" font-size="50" text-anchor="middle">60</text></svg>',
+  flag_rouge: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="40" y1="20" x2="40" y2="128" stroke="#333" stroke-width="5"/><path d="M42 22 L96 38 L42 56 Z" fill="#d62828"/><ellipse cx="40" cy="128" rx="20" ry="5" fill="#d62828" opacity=".6"/></svg>',
+  flag_bleu: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="40" y1="20" x2="40" y2="128" stroke="#333" stroke-width="5"/><path d="M42 22 L96 38 L42 56 Z" fill="#1e5aa8"/><ellipse cx="40" cy="128" rx="20" ry="5" fill="#1e5aa8" opacity=".6"/></svg>',
+  sucette: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="60" y1="50" x2="60" y2="128" stroke="#555" stroke-width="6"/><circle cx="60" cy="38" r="20" fill="#f2a01e" stroke="#333" stroke-width="3"/><path d="M14 112 q8-14 18-4 q6-12 14 0" stroke="#7a5230" stroke-width="3" fill="none"/></svg>',
+  triopan: '<svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><path d="M80 8 L150 112 H10 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><text x="80" y="92" font-family="Arial,sans-serif" font-weight="700" font-size="18" text-anchor="middle">2 km</text><circle cx="76" cy="48" r="5"/><path d="M73 54 l-7 16 h6 l4-9 6 4 1 13 h5 l-2-16 -7-7z" fill="#111"/></svg>'
+};
+
+/* Figures ajoutées aux leçons
+   l : id de leçon ; at : "start" | "end" | texte après lequel insérer ; figs : [{ src | svg, cap }] ; row : figures côte à côte */
+APP.ILLUS = [
+  { l: "projet-1", at: "</ul>", figs: [{ src: "img/situation.jpg", cap: "Emprise des points sources et récepteurs, du lac de Neuchâtel au lac de Morat." }] },
+  { l: "projet-2", at: "end", figs: [{ src: "img/lvl_terrain.jpg", cap: "Acquisition LVL de juin 2026 (étude de la couche superficielle) : déjà du travail en bord de route, en haute visibilité." }] },
+  { l: "projet-3", at: "start", figs: [{ src: "img/dispositif_points.jpg", cap: "Tout le dispositif : capteurs terrestres, points vibro, hydrophones et tirs airgun." }] },
+  { l: "sis-1", at: "end", figs: [{ src: "img/essais_2d.jpg", cap: "Ce que l'on cherche à obtenir : une section sismique (essais 2D de juillet 2026, 2 vibrateurs, 5-85 Hz, 36 s). Chaque trait sombre est une couche du sous-sol." }] },
+  { l: "sis-2", at: "end", figs: [{ src: "img/preplot_detail.jpg", cap: "Extrait du preplot sur fond aérien : les lignes se croisent et chaque point a sa place." }] },
+  { l: "plan-1", at: "end", figs: [{ src: "img/pob.jpg", cap: "Évolution prévisionnelle des effectifs : bleu = jour, rouge = nuit. Pic d'environ 105 personnes pendant la production." }] },
+  { l: "plan-3", at: "<h4>Comment circule l'information</h4>", figs: [{ src: "img/organigramme.jpg", cap: "Organigramme du projet (planning prévisionnel du 15/11)." }] },
+  { l: "plan-3", at: "end", figs: [{ src: "img/workflow.jpg", cap: "Workflow : du permittage et du preplot jusqu'aux rapports au client." }] },
+  { l: "sec-1", at: "<h4>Numéros d'urgence (Suisse)</h4>", row: true, figs: [{ src: "img/gilet.jpg", cap: "Gilet haute visibilité GTGI (fourni)." }, { src: "img/gilet_dos.jpg", cap: "Veste haute visibilité GTGI, vue de dos (fournie)." }] },
+  { l: "sec-2", at: "end", row: true, figs: [{ svg: "travaux", cap: "« Attention travaux »" }, { svg: "v60", cap: "Limitation à 60 km/h (hors localité)" }, { svg: "triopan", cap: "Triopan « Travaux 2 km »" }] },
+  { l: "sec-3", at: "<h4>Hiver</h4>", row: true, figs: [{ src: "img/climat_temp.jpg", cap: "Températures moyennes de novembre à mars (Payerne, normales 1991-2020)." }, { src: "img/climat_precip.jpg", cap: "Précipitations, jours de gel et jours d'hiver." }] },
+  { l: "sec-3", at: "<h4>Vibrateurs</h4>", figs: [{ src: "img/markiv.jpg", cap: "Vibrateur IVI Mark IV utilisé sur le projet : on ne s'en approche pas sans y être autorisé." }] },
+  { l: "topo-1", at: "</ul>", row: true, figs: [{ src: "img/topo_foret.jpg", cap: "Points à implanter en forêt : récepteurs (vert) et sources (rose)." }, { src: "img/topo_ordre.jpg", cap: "Ordre de passage proposé, semaine par semaine (S1 à S5)." }] },
+  { l: "topo-1", at: "end", row: true, figs: [{ src: "img/r12i.jpg", cap: "GNSS Trimble R12i" }, { src: "img/rs4.jpg", cap: "GNSS Emlid Reach RS4" }, { src: "img/s5.jpg", cap: "Station totale Trimble S5" }] },
+  { l: "topo-3", at: "start", row: true, figs: [{ svg: "flag_bleu", cap: "Receiver = bleu" }, { svg: "flag_rouge", cap: "Source = rouge" }, { svg: "sucette", cap: "Animaux = sucette" }] },
+  { l: "topo-4", at: "end", figs: [{ src: "docs/regles_topo_p1.png", cap: "La fiche « Les règles du terrain », page 1 (à garder sur soi)." }] },
+  { l: "topo-5", at: "start", figs: [{ src: "img/markiv.jpg", cap: "Le Mark IV : 2,44 m de large, 3,34 m au mât, 8 m de long." }] },
+  { l: "topo-6", at: "start", figs: [{ src: "docs/regles_topo_p2.png", cap: "La fiche « Les règles du terrain », page 2 : accès vibro et sécurité." }] },
+  { l: "nod-1", at: "<h4>Trois façons de le fixer</h4>", row: true, figs: [{ src: "img/stryde.jpg", cap: "Un node Stryde posé dans l'herbe : petit, orange, avec son autocollant d'information." }, { src: "img/stryde_specs.jpg", cap: "Fiche technique du node (taille réelle à droite)." }] },
+  { l: "vib-1", at: "<h4>Une flotte = 7 personnes</h4>", row: true, figs: [{ src: "img/markiv.jpg", cap: "Mark IV en position de vibration : la plaque est descendue au sol." }, { src: "img/markiv_fiche.jpg", cap: "Fiche du constructeur (IVI)." }] },
+  { l: "vib-2", at: "<h4>Séparation entre flottes</h4>", figs: [{ src: "img/sweeps.jpg", cap: "Les deux sweeps : production BB 8001 (5→85 Hz en 36 s, vert) et basse fréquence LF 8003 (15 s, orange)." }] },
+  { l: "ppv-1", at: "<h4>La norme VSS 40 312</h4>", figs: [{ src: "img/vms.jpg", cap: "L'appareil de mesure GSI VMS (3 axes)." }] },
+  { l: "ppv-1", at: "<h4>Ce que montrent les courbes distance / vitesse</h4>", figs: [{ src: "img/vss_tableau.jpg", cap: "Valeurs indicatives de la norme VSS 40 312 : en jaune, celles retenues pour la vibrosismique." }] },
+  { l: "ppv-1", at: "end", figs: [{ src: "img/ppv_courbe.jpg", cap: "Courbe PPV : vitesse en fonction de la distance au vibrateur (rouge = 80 %, vert = 50 %)." }] },
+  { l: "tc-1", at: "end", figs: [{ src: "img/securite_route.jpg", cap: "Schéma de sécurisation d'une route principale à 2 voies (PEP) : vibrateur au centre, vibpush (A), traffic control de part et d'autre, panneaux à 50 m / 150 m." }] },
+  { l: "bf-1", at: "end", row: true, figs: [{ src: "img/zone_bf.jpg", cap: "La zone basse fréquence (en rose) dans l'emprise du projet." }, { src: "img/sweeps.jpg", cap: "Le sweep BF passe 12 s sur 15 sous 8 Hz." }] },
+  { l: "lac-1", at: "end", figs: [{ src: "img/lac_plan.jpg", cap: "Exemple de plan de pose des hydrophones le long d'une rive (document de reconnaissance S3, novembre 2026)." }] },
+  { l: "lac-1", at: "end", row: true, figs: [{ src: "img/base_morat_embarcadere.jpg", cap: "Base lacustre de Morat, option embarcadère (Vully-les-Lacs)." }, { src: "img/base_morat_port.jpg", cap: "Base lacustre de Morat, option port." }] }
+];
+
+/* Questions illustrées ajoutées aux quiz (img : chemin, ou "svg:nom") */
+APP.QUIZ_IMG = {
+  projet: [
+    { img: "img/situation.jpg", q: "Cette carte montre l'emprise du projet. Entre quels lacs s'étend-elle ?", a: ["Lac de Neuchâtel et lac de Morat", "Léman et lac de Neuchâtel", "Lac de Bienne et lac de Morat", "Lac de la Gruyère et Léman"], c: 0, why: "Environ 500 km² entre les deux lacs, autour de Payerne et Avenches." }
+  ],
+  sismique: [
+    { img: "img/essais_2d.jpg", q: "Que représente cette image ?", a: ["Une section sismique : l'image du sous-sol obtenue après traitement", "Le planning des flottes", "Un relevé GPS", "Le bruit enregistré par un node"], c: 0, why: "C'est le résultat des essais 2D : chaque trait est une couche géologique." }
+  ],
+  planning: [
+    { img: "img/pob.jpg", q: "D'après ce graphique des effectifs, quand le projet compte-t-il le plus de monde ?", a: ["Pendant la production, de mi-janvier à début mars", "En novembre", "En décembre", "Après le 20 mars"], c: 0, why: "≈ 105 personnes : environ 70 de jour (bleu) et 35 de nuit (rouge)." }
+  ],
+  securite: [
+    { img: "img/gilet_dos.jpg", q: "Ce vêtement haute visibilité…", a: ["est fourni par le projet", "doit être acheté par chacun", "n'est porté que la nuit", "est facultatif en forêt"], c: 0, why: "Haute visibilité, gants, protections auditives et frontales sont fournis ; pas les chaussures." },
+    { img: "svg:travaux", q: "Où se pose ce panneau quand on travaille en bord de route ?", a: ["En amont et en aval de la zone, côté sens de circulation", "Uniquement sur le véhicule", "Seulement en forêt", "Au milieu de la route"], c: 0, why: "Un panneau en amont, un en aval ; plus 60 km/h hors localité." },
+    { img: "img/markiv.jpg", q: "Ce camion vibre près de vous. Que faites-vous ?", a: ["Je reste à distance, sauf autorisation", "Je m'approche pour regarder la plaque", "Je passe devant pour gagner du temps", "Je touche la plaque pour sentir la vibration"], c: 0, why: "Personne ne s'approche d'un vibrateur sans y être autorisé." }
+  ],
+  topo: [
+    { img: "svg:flag_rouge", q: "Ce flag rouge planté au bord d'un chemin indique…", a: ["une source (point vibro)", "un récepteur", "une zone NO GO", "une parcelle avec animaux"], c: 0, why: "Receiver = bleu, source = rouge." },
+    { img: "svg:sucette", q: "Pourquoi ce repère « sucette » plutôt qu'un flag ?", a: ["La parcelle accueille des animaux", "Le point est une source BF", "Le point est hors tolérance", "C'est un point de référence"], c: 0, why: "Plastique dur, jamais de flags classiques avec des animaux." },
+    { img: "img/rs4.jpg", q: "Quel est cet instrument ?", a: ["Un GNSS Emlid Reach RS4", "Un appareil PPV", "Un node Stryde", "Une radio UHF"], c: 0, why: "GNSS RTK utilisé par les topographes (avec les Trimble)." },
+    { img: "svg:gabarit", q: "Une branche entre dans le gabarit (cercle rouge) sur le chemin d'accès à une source. Que faites-vous ?", a: ["J'implante et j'envoie un message ÉLAGAGE", "Je skippe le point", "Je coupe la branche moi-même", "Je n'implante pas et ne dis rien"], c: 0, why: "Passable après élagage : implanter + message élagage avec photo." }
+  ],
+  nodes: [
+    { img: "img/stryde.jpg", q: "Qu'est-ce que cet objet ?", a: ["Un node Stryde (capteur sismique)", "Une balise GPS de chantier", "Un appareil PPV", "Un piquet de topographe"], c: 0, why: "150 g, 1 composante, ≈ 28 jours de batterie." },
+    { img: "img/stryde.jpg", q: "Ce node doit-il rester posé sur le sol comme ça s'il peut être enfoncé ?", a: ["Non, on l'enfonce à nu pour un bon couplage", "Oui, posé à plat suffit", "Oui, c'est mieux pour le GPS", "Non, il faut le mettre sur embase"], c: 0, why: "Enfoncé à nu = meilleure solution ; l'embase est à éviter." }
+  ],
+  vibro: [
+    { img: "img/markiv.jpg", q: "En mode normal, combien de ces vibrateurs forment une flotte ?", a: ["2", "1", "3", "6"], c: 0, why: "3 flottes de 2 ; en BF, 2 flottes de 3." },
+    { img: "img/sweeps.jpg", q: "Sur ce graphique, quel sweep dure 36 s ?", a: ["Le sweep de production BB 8001 (vert)", "Le sweep BF LF 8003 (orange)", "Les deux", "Aucun"], c: 0, why: "BB 8001 : 5→85 Hz en 36 s ; LF 8003 : 15 s." }
+  ],
+  ppv: [
+    { img: "img/vms.jpg", q: "Quel est cet appareil ?", a: ["L'enregistreur PPV GSI VMS", "Le boîtier de navigation du vibrateur", "Un chargeur de nodes", "Une radio"], c: 0, why: "Il mesure la vitesse particulaire sur 3 axes." },
+    { img: "img/ppv_courbe.jpg", q: "D'après cette courbe (2 Mark IV), au-delà de quelle distance 6 mm/s n'est plus dépassé ?", a: ["12 m", "2 m", "30 m", "50 m"], c: 0, why: "3 mm/s n'est dépassé qu'à moins de 20 m ; vers 1 mm/s au-delà de 30 m." }
+  ],
+  traffic: [
+    { img: "svg:v60", q: "Quand ajoute-t-on ce panneau autour du chantier ?", a: ["Hors localité", "Seulement en ville", "Uniquement de jour", "Jamais"], c: 0, why: "Hors localité, réduction de vitesse à 60 km/h." },
+    { img: "img/securite_route.jpg", q: "Sur ce schéma, à quelle distance minimale sont les panneaux hors localité ?", a: ["150 m", "50 m", "20 m", "500 m"], c: 0, why: "50 m en localité, 150 m hors localité." }
+  ],
+  bf: [
+    { img: "img/zone_bf.jpg", q: "La zone rose sur cette carte correspond à…", a: ["la zone tirée une seconde fois en basse fréquence", "une zone NO GO", "la zone airgun", "la zone déjà terminée"], c: 0, why: "Grille de 120 m, 2 flottes de 3 vibros, sweep 15 s." }
+  ],
+  lacustre: [
+    { img: "img/lac_plan.jpg", q: "Que sont ces lignes de points le long de la rive ?", a: ["Des hydrophones posés au fond du lac", "Des bouées de navigation", "Des points vibro", "Des zones de baignade"], c: 0, why: "1 296 hydrophones au total, déplacés de Morat vers Neuchâtel." }
+  ]
+};
+
+/* Application au chargement */
+(function () {
+  function figHTML(f) {
+    var inner = f.svg ? '<div class="figsvg">' + (APP.SVG[f.svg] || "") + "</div>" : '<img src="' + f.src + '" alt="" loading="lazy">';
+    return '<figure class="fig' + (f.svg ? " svgfig" : "") + '">' + inner + (f.cap ? "<figcaption>" + f.cap + "</figcaption>" : "") + "</figure>";
+  }
+  APP.ILLUS.forEach(function (it) {
+    for (var mid in APP.MODULES) {
+      APP.MODULES[mid].lessons.forEach(function (ls) {
+        if (ls.id !== it.l) return;
+        var block = '<div class="figs' + (it.row ? " row" : "") + '">' + it.figs.map(figHTML).join("") + "</div>";
+        if (it.at === "start") ls.html = block + ls.html;
+        else if (it.at === "end") ls.html = ls.html + block;
+        else {
+          var i = ls.html.indexOf(it.at);
+          if (i < 0) ls.html += block;
+          else if (it.at.charAt(0) === "<" && it.at.charAt(1) !== "/") ls.html = ls.html.slice(0, i) + block + ls.html.slice(i); // avant un titre
+          else ls.html = ls.html.slice(0, i + it.at.length) + block + ls.html.slice(i + it.at.length); // après une fin de bloc
+        }
+      });
+    }
+  });
+  for (var k in APP.QUIZ_IMG) if (APP.MODULES[k]) APP.MODULES[k].quiz = APP.MODULES[k].quiz.concat(APP.QUIZ_IMG[k]);
+})();
