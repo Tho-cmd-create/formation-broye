@@ -139,10 +139,10 @@ APP.POSTES = [
 APP.CONTACTS = {
   roles: [
     { r: "Project Manager", m: "management-broye@gtgi.ch", resp: "V. Métraux", sup: "J. Reymond" },
-    { r: "PC Permit", m: "permit-broye@gtgi.ch", resp: "B. Englert", sup: "G. Mijic" },
+    { r: "PC Permit", m: "permit-broye@gtgi.ch", resp: "—", sup: "—" },
     { r: "PC Acquisition", m: "acquisition-broye@gtgi.ch", resp: "T. Flament", sup: "—" },
     { r: "HSE", m: "hse-broye@gtgi.ch", resp: "M. Beck", sup: "à définir" },
-    { r: "GIS", m: "gis-broye@gtgi.ch", resp: "S. Ghinet", sup: "B. Englert" },
+    { r: "GIS", m: "gis-broye@gtgi.ch", resp: "S. Ghinet", sup: "—" },
     { r: "QC", m: "qc-broye@gtgi.ch", resp: "R. Meghezi", sup: "V. Métraux / M. Menichelli" },
     { r: "Admin", m: "admin-broye@gtgi.ch", resp: "F. Sendall", sup: "K. Stämpfli" }
   ],
