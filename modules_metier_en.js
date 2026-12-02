@@ -353,7 +353,7 @@ APP.MODULES.vibpush = {
         <li>The vibpusher is not part of the traffic set-up but is <b>responsible for safety around the vibrator</b>: no pedestrian approaches the machines.</li>
         <li>On <b>narrow tracks</b>, they always stand where they are at <b>no risk</b> from the truck.</li>
         <li>Every reversing move is announced and coordinated on channel 1.</li>
-        <li>Internal reference procedures: IN 317 (operations), IN 320 (distances), <b>IN 321 (working around a vibrator)</b>, IN 318/319 (refuelling), IN 322 (maintenance), IN 323 (tyres).</li>
+        <li>Internal reference procedures: IN 317 (operations), IN 320 (distances), <b>IN 321 (working around a vibrator)</b>, IN 318 (refuelling), IN 319 (start-up and shutdown), IN 322 (maintenance), IN 323 (tyres).</li>
       </ul>
       <div class="callout">The online permitter can accompany the fleet: access to closed areas (keys), dealing with residents and onlookers.</div>` }
   ],
@@ -463,7 +463,7 @@ APP.MODULES.traffic = {
         <li>In the centre: the <b>vibrator(s)</b>, made visible by beacons, LED lighting and a "Roadworks" sign.</li>
         <li>The <b>two traffic controllers</b> stand on either side, with <b>retroreflective green/red paddles</b> and <b>light wands</b>. They coordinate <b>by radio</b> to open one direction or the other.</li>
         <li><b>By default, if there is no traffic, both directions stay closed.</b></li>
-        <li><b>Warning triangles</b> "Roadworks", "Road narrows", "60 km/h" at a distance on each side: <b>at least 50 m in built-up areas, 150 m outside</b>.</li>
+        <li><b>"Roadworks"</b> signs (plus <b>60 km/h</b> and end-of-limit outside built-up areas) on each side: <b>no more than 50 m in built-up areas, 150 to 250 m outside</b> (DGMR diagrams in the HSSE plan, see the HSE traffic control module).</li>
         <li>Signs of class <b>R2 or R3</b> (standard SN 640 871).</li>
       </ul>` },
     { id: "tc-2", title: "Junctions, tracks and radio", min: 3, html: `
@@ -477,7 +477,7 @@ APP.MODULES.traffic = {
   ],
   quiz: [
     { q: "No car in sight: both directions are…", a: ["Closed", "Open", "Opened alternately every minute", "As the driver chooses"], c: 0, why: "By default both directions stay closed." },
-    { q: "Minimum distance of the warning triangles outside built-up areas?", a: ["150 m", "50 m", "20 m", "500 m"], c: 0, why: "50 m in built-up areas, 150 m outside." },
+    { q: "Distance of the signs outside built-up areas?", a: ["150 to 250 m", "No more than 50 m", "20 m", "500 m"], c: 0, why: "No more than 50 m in built-up areas, 150 to 250 m outside." },
     { q: "Which standard covers the mobile work site?", a: ["VSS 40.886", "ISO 9001", "SN 640 871 only", "None"], c: 0, why: "SN 640 871 covers the sign class." },
     { q: "The convoy reaches a roundabout:", a: ["Extra operators block every entry", "Go through without stopping", "One TC is enough", "Wait for daylight"], c: 0, why: "Until the work site has left the area." },
     { q: "On a narrow forest track:", a: ["Warning triangles across the junctions before and after", "Two TC with paddles", "Nothing is needed", "One TC in the middle of the track"], c: 0, why: "The section is closed to traffic." },
@@ -525,7 +525,7 @@ APP.MODULES.meca = {
         <li>Sensitive operations: dedicated procedures (transport, refuelling, incident handling), carried out <b>only by trained and authorised staff</b>.</li>
       </ul>
       <h4>Reference procedures</h4>
-      <p>IN 317 Vibrator General Operations · IN 318 Vibrator truck refuelling (FR) · IN 319 Vibrator Refueling · IN 320 Vibrator Distances · IN 321 Working around a vibrator · IN 322 Vibrator Maintenance · IN 323 Vibrator Tires.</p>
+      <p>IN 317 Vibrator General Operations · IN 318 Vibrator Refueling · IN 319 Vibrator Starting and Shutdown · IN 320 Vibrator Safety Distances · IN 323 Vibrator Changing Tires · IN 335 CEMO diesel tanks (FR). Details in the module "HSE: mechanics, refuelling and fuel".</p>
       <p><b>PPE</b>: gloves and safety glasses for any work on the vibrators.</p>` }
   ],
   quiz: [

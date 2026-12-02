@@ -423,6 +423,7 @@
       else if (t === "carte") { w.classList.add("mapwrap"); setTimeout(function () { carte(w); }, 30); w.parentNode.insertBefore(el("a", { class: "btn sm", href: "#carte", html: ic("map") + T(" Ouvrir la carte complète (choix des couches)") }), w.nextSibling); }
       else if (t === "gabarit") w.innerHTML = svgGabarit();
       else if (t === "urgences") w.appendChild(urgences());
+      else if (t === "epi") w.appendChild(epiTable());
       else if (t === "contacts") w.appendChild(contactsTable());
       else if (t === "hotline") w.textContent = A.CONTACTS.hotline;
       else if (t === "signalisation") w.innerHTML = svgSignalisation();
@@ -488,6 +489,28 @@
     A.CONTACTS.urgences.forEach(function (u) { g.appendChild(el("a", { class: "urg-i", href: "tel:" + u.n }, [el("b", null, u.n), el("span", null, u.l)])); });
     return g;
   }
+  function epiTable() {
+    var E = A.EPI, box = el("div", { class: "epi-box" });
+    if (!E) return box;
+    var mine = [];
+    mesPostes().forEach(function (id) { var c = E.map[id]; if (c != null && mine.indexOf(c) < 0) mine.push(c); });
+    if (mine.length) {
+      var need = E.rows.filter(function (r) { return mine.some(function (c) { return r[1][c]; }); }).map(function (r) {
+        var only2 = mine.every(function (c) { return r[1][c] !== 1; });
+        return r[0] + (only2 ? " (" + E.note2 + ")" : "");
+      });
+      box.appendChild(el("div", { class: "callout" }, [el("b", null, T("Pour votre poste : ")), document.createTextNode(need.join(" · ") + ".")]));
+    }
+    var t = el("table", { class: "tbl small epi" });
+    t.appendChild(el("tr", null, [el("th", null, "")].concat(E.cols.map(function (c, i) { return el("th", { class: mine.indexOf(i) >= 0 ? "on" : "" }, c); }))));
+    E.rows.forEach(function (r) {
+      t.appendChild(el("tr", null, [el("td", null, el("b", null, r[0]))].concat(r[1].map(function (v, i) {
+        return el("td", { class: (mine.indexOf(i) >= 0 ? "on " : "") + (v ? "y" : "n") }, v === 2 ? E.note2 : v ? "✔" : "–");
+      }))));
+    });
+    box.appendChild(el("div", { class: "tscroll" }, t));
+    return box;
+  }
   function contactsTable() {
     var t = el("table", { class: "tbl small" });
     t.appendChild(el("tr", null, [el("th", null, T("Rôle")), el("th", null, T("Adresse")), el("th", null, T("Responsable")), el("th", null, T("Suppléant"))]));
@@ -510,7 +533,7 @@
   function svgDispositif() {
     return '<div class="schema"><svg viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">' +
       '<rect x="0" y="60" width="680" height="90" fill="#374151"/><line x1="0" y1="105" x2="680" y2="105" stroke="#fff" stroke-width="3" stroke-dasharray="22 16"/>' +
-      T('<g transform="translate(40,80)"><path d="M0 -18 L12 6 H-12 Z" fill="#fff" stroke="#e8862a" stroke-width="3"/></g><text x="40" y="180" font-size="11" text-anchor="middle">Triopans</text><text x="40" y="194" font-size="10" text-anchor="middle" fill="#666">≥ 150 m hors loc.</text>') +
+      T('<g transform="translate(40,80)"><path d="M0 -18 L12 6 H-12 Z" fill="#fff" stroke="#e8862a" stroke-width="3"/></g><text x="40" y="180" font-size="11" text-anchor="middle">Triopans</text><text x="40" y="194" font-size="10" text-anchor="middle" fill="#666">150-250 m hors loc.</text>') +
       T('<g transform="translate(640,130)"><path d="M0 -18 L12 6 H-12 Z" fill="#fff" stroke="#e8862a" stroke-width="3"/></g><text x="640" y="180" font-size="11" text-anchor="middle">Triopans</text>') +
       T('<circle cx="170" cy="128" r="10" fill="#22c55e"/><circle cx="170" cy="128" r="10" fill="none" stroke="#fff" stroke-width="2"/><text x="170" y="180" font-size="12" text-anchor="middle" font-weight="700">TC (D)</text><text x="170" y="194" font-size="10" text-anchor="middle" fill="#666">palette + bâton lumineux</text>') +
       T('<circle cx="510" cy="82" r="10" fill="#ef4444" stroke="#fff" stroke-width="2"/><text x="510" y="180" font-size="12" text-anchor="middle" font-weight="700">TC (D\')</text><text x="510" y="194" font-size="10" text-anchor="middle" fill="#666">coordination radio</text>') +

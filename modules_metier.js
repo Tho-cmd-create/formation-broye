@@ -352,7 +352,7 @@ APP.MODULES.vibpush = {
         <li>Le vibpusher n'est pas dans le dispositif de circulation mais il est <b>responsable de la sécurité autour du vibrateur</b> : aucun piéton ne s'approche des machines.</li>
         <li>Sur les <b>chemins étroits</b>, il se positionne toujours là où il ne court <b>aucun risque</b> par rapport au camion.</li>
         <li>Toute marche arrière est annoncée et coordonnée sur la fréquence 1.</li>
-        <li>Les procédures internes de référence : IN 317 (opérations), IN 320 (distances), <b>IN 321 (travailler autour d'un vibrateur)</b>, IN 318/319 (ravitaillement), IN 322 (maintenance), IN 323 (pneus).</li>
+        <li>Les procédures internes de référence : IN 317 (opérations), IN 320 (distances), <b>IN 321 (travailler autour d'un vibrateur)</b>, IN 318 (ravitaillement), IN 319 (démarrage et arrêt), IN 322 (maintenance), IN 323 (pneus).</li>
       </ul>
       <div class="callout">Le permitteur online peut accompagner la flotte : accès aux zones fermées (clés), accueil des riverains et des curieux.</div>` }
   ],
@@ -462,7 +462,7 @@ APP.MODULES.traffic = {
         <li>Au centre : le ou les <b>vibrateurs</b>, visibles grâce aux gyrophares, éclairages LED et panneau « Attention travaux ».</li>
         <li>Les <b>deux traffic control</b> sont de part et d'autre, avec des <b>palettes vert/rouge rétroréfléchissantes</b> et des <b>bâtons lumineux</b>. Ils se coordonnent <b>par radio</b> pour ouvrir un sens ou l'autre.</li>
         <li><b>Par défaut, s'il n'y a pas de trafic, les deux sens restent fermés.</b></li>
-        <li><b>Triopans</b> « Attention travaux », « Attention rétrécissement », « 60 km/h » à distance de chaque côté : <b>50 m minimum en localité, 150 m hors localité</b>.</li>
+        <li>Panneaux <b>« Travaux »</b> (et <b>60 km/h</b> + fin de limitation hors localité) de chaque côté : <b>au plus 50 m en localité, 150 à 250 m hors localité</b> (schémas DGMR du PHSSE, voir le module HSE traffic control).</li>
         <li>Panneaux de classe <b>R2 ou R3</b> (norme SN 640 871).</li>
       </ul>` },
     { id: "tc-2", title: "Carrefours, chemins et radio", min: 3, html: `
@@ -476,7 +476,7 @@ APP.MODULES.traffic = {
   ],
   quiz: [
     { q: "Pas de voiture en vue : les deux sens sont…", a: ["Fermés", "Ouverts", "Ouverts alternativement toutes les minutes", "Au choix du chauffeur"], c: 0, why: "Par défaut les deux sens restent fermés." },
-    { q: "Distance minimale des triopans hors localité ?", a: ["150 m", "50 m", "20 m", "500 m"], c: 0, why: "50 m en localité, 150 m hors localité." },
+    { q: "Distance des panneaux hors localité ?", a: ["150 à 250 m", "Au plus 50 m", "20 m", "500 m"], c: 0, why: "Au plus 50 m en localité, 150 à 250 m hors localité." },
     { q: "Quelle norme encadre le chantier mobile ?", a: ["VSS 40.886", "ISO 9001", "SN 640 871 uniquement", "Aucune"], c: 0, why: "SN 640 871 concerne la classe des panneaux." },
     { q: "Le convoi arrive à un rond-point :", a: ["Des opérateurs supplémentaires bloquent toutes les entrées", "On passe sans s'arrêter", "Un seul TC suffit", "On attend le jour"], c: 0, why: "Jusqu'à ce que le chantier ait quitté la zone." },
     { q: "Sur un chemin forestier étroit :", a: ["Triopans en travers aux carrefours avant et après", "Deux TC avec palettes", "Rien n'est nécessaire", "Un TC au milieu du chemin"], c: 0, why: "Le tronçon est fermé à la circulation." },
@@ -524,7 +524,7 @@ APP.MODULES.meca = {
         <li>Opérations sensibles : procédures dédiées (transport, plein, gestion d'incident), réalisées <b>uniquement par du personnel formé et autorisé</b>.</li>
       </ul>
       <h4>Procédures de référence</h4>
-      <p>IN 317 Vibrator General Operations · IN 318 Ravitaillement camion vibrateur · IN 319 Vibrator Refueling · IN 320 Vibrator Distances · IN 321 Working around a vibrator · IN 322 Vibrator Maintenance · IN 323 Vibrator Tires.</p>
+      <p>IN 317 Vibrator General Operations · IN 318 Ravitaillement camion vibrateur · IN 319 Démarrage et arrêt du vibrateur · IN 320 Distances de sécurité · IN 323 Changement de roue · IN 335 Usage des cuves diesel CEMO. Le détail est dans le module « HSE mécanique, pleins et carburant ».</p>
       <p><b>EPI</b> : gants et lunettes de protection pour tout travail sur les vibrateurs.</p>` }
   ],
   quiz: [

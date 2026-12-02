@@ -3,6 +3,7 @@
 (function () {
   var A = window.APP = window.APP || {};
   var D = {
+    "Pour votre poste : ": "For your job: ",
     " % pour valider. Relisez les leçons et retentez.": " % to pass. Re-read the lessons and try again.",
     " %. Révisez les modules ci-dessous puis réessayez.": " %. Review the modules below, then try again.",
     " %. Vous pouvez recommencer autant que nécessaire.": " %. You can retry as many times as you need.",
@@ -227,7 +228,7 @@
     "coordination radio": "radio coordination",
     "amont": "upstream",
     "aval": "downstream",
-    "≥ 150 m hors loc.": "≥ 150 m outside towns",
+    "150-250 m hors loc.": "150-250 m outside towns",
     "8,0 m (8,7 m avec treuil)": "8.0 m (8.7 m with winch)",
     "radio fréquence 2 (réservée aux TC)": "radio channel 2 (traffic control only)",
     "sens de circulation": "traffic direction",

@@ -7,12 +7,16 @@ window.APP = window.APP || {};
 
 /* Petits dessins vectoriels réutilisables (questions et leçons) */
 APP.SVG = {
-  travaux: '<svg viewBox="0 0 120 108" xmlns="http://www.w3.org/2000/svg"><path d="M60 6 L114 100 H6 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><circle cx="54" cy="44" r="6"/><path d="M50 52 l-10 22 h8 l6-12 8 6 2 18 h7 l-3-22 -10-10z M30 84 h52 l-8-8 h-36z" fill="#111"/></svg>',
-  v60: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="54" fill="#fff" stroke="#d62828" stroke-width="12"/><text x="60" y="78" font-family="Arial,sans-serif" font-weight="700" font-size="50" text-anchor="middle">60</text></svg>',
   flag_rouge: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="40" y1="20" x2="40" y2="128" stroke="#333" stroke-width="5"/><path d="M42 22 L96 38 L42 56 Z" fill="#d62828"/><ellipse cx="40" cy="128" rx="20" ry="5" fill="#d62828" opacity=".6"/></svg>',
   flag_bleu: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="40" y1="20" x2="40" y2="128" stroke="#333" stroke-width="5"/><path d="M42 22 L96 38 L42 56 Z" fill="#1e5aa8"/><ellipse cx="40" cy="128" rx="20" ry="5" fill="#1e5aa8" opacity=".6"/></svg>',
   sucette: '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="122" width="120" height="18" fill="#9bbf73"/><line x1="60" y1="50" x2="60" y2="128" stroke="#555" stroke-width="6"/><circle cx="60" cy="38" r="20" fill="#f2a01e" stroke="#333" stroke-width="3"/><path d="M14 112 q8-14 18-4 q6-12 14 0" stroke="#7a5230" stroke-width="3" fill="none"/></svg>',
-  triopan: '<svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><path d="M80 8 L150 112 H10 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><text x="80" y="92" font-family="Arial,sans-serif" font-weight="700" font-size="18" text-anchor="middle">2 km</text><circle cx="76" cy="48" r="5"/><path d="M73 54 l-7 16 h6 l4-9 6 4 1 13 h5 l-2-16 -7-7z" fill="#111"/></svg>'
+  travaux: '<svg viewBox="0 0 120 108" xmlns="http://www.w3.org/2000/svg"><path d="M60 6 L114 100 H6 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><g fill="#111" stroke="#111" stroke-linecap="round" stroke-linejoin="round"><circle cx="45" cy="45" r="6" stroke="none"/><path d="M47 54 L58 69" stroke-width="9" fill="none"/><path d="M58 69 L51 86 M58 69 L66 86" stroke-width="6" fill="none"/><path d="M49 58 L62 67 L71 74" stroke-width="5" fill="none"/><path d="M40 52 L78 80" stroke-width="3" fill="none"/><path d="M75 76 L84 74 L86 83 Z" stroke-width="2"/><path d="M64 91 Q83 58 104 91 Z" stroke="none"/></g></svg>',
+  v60: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="54" fill="#fff" stroke="#d62828" stroke-width="12"/><text x="60" y="78" font-family="Arial,sans-serif" font-weight="700" font-size="50" text-anchor="middle">60</text></svg>',
+  fin60: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="55" fill="#fff" stroke="#222" stroke-width="3"/><text x="60" y="78" font-family="Arial,sans-serif" font-weight="700" font-size="50" text-anchor="middle" fill="#777">60</text><g stroke="#222" stroke-width="2.5"><line x1="24" y1="104" x2="96" y2="16"/><line x1="30" y1="108" x2="102" y2="20"/><line x1="18" y1="100" x2="90" y2="12"/></g></svg>',
+  sensinterdit: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="56" fill="#d62828" stroke="#fff" stroke-width="3"/><rect x="18" y="50" width="84" height="20" fill="#fff"/></svg>',
+  palette: '<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg"><g><rect x="52" y="78" width="8" height="66" fill="#555"/><circle cx="56" cy="50" r="42" fill="#d62828" stroke="#fff" stroke-width="3"/><rect x="24" y="43" width="64" height="14" fill="#fff"/></g><g><rect x="160" y="78" width="8" height="66" fill="#555"/><circle cx="164" cy="50" r="42" fill="#fff" stroke="#bbb" stroke-width="2"/><circle cx="164" cy="50" r="32" fill="#1f9d55"/></g><text x="110" y="56" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#888">⇄</text></svg>',
+  deviation: '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="56" fill="#1e5aa8" stroke="#fff" stroke-width="3"/><path d="M82 34 L44 72" stroke="#fff" stroke-width="12" stroke-linecap="square"/><path d="M30 86 L34 52 L64 82 Z" fill="#fff"/></svg>',
+  triopan: '<svg viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M70 104 L40 146 M70 104 L100 146 M70 104 L70 146" stroke="#555" stroke-width="5"/><g transform="translate(10,0)"><path d="M60 6 L114 100 H6 Z" fill="#fff" stroke="#d62828" stroke-width="10" stroke-linejoin="round"/><g fill="#111" stroke="#111" stroke-linecap="round" stroke-linejoin="round"><circle cx="45" cy="45" r="6" stroke="none"/><path d="M47 54 L58 69" stroke-width="9" fill="none"/><path d="M58 69 L51 86 M58 69 L66 86" stroke-width="6" fill="none"/><path d="M49 58 L62 67 L71 74" stroke-width="5" fill="none"/><path d="M40 52 L78 80" stroke-width="3" fill="none"/><path d="M75 76 L84 74 L86 83 Z" stroke-width="2"/><path d="M64 91 Q83 58 104 91 Z" stroke="none"/></g></g></svg>'
 };
 
 /* Figures ajoutées aux leçons
@@ -26,10 +30,9 @@ APP.ILLUS = [
   { l: "plan-1", at: "end", figs: [{ src: "img/pob.jpg", cap: "Évolution prévisionnelle des effectifs : bleu = jour, rouge = nuit. Pic d'environ 105 personnes pendant la production." }] },
   { l: "plan-3", at: "<h4>Comment circule l'information</h4>", figs: [{ src: "img/organigramme.jpg", cap: "Organigramme du projet (planning prévisionnel du 15/11)." }] },
   { l: "plan-3", at: "end", figs: [{ src: "img/workflow.jpg", cap: "Workflow : du permittage et du preplot jusqu'aux rapports au client." }] },
-  { l: "sec-1", at: "<h4>Numéros d'urgence (Suisse)</h4>", row: true, figs: [{ src: "img/gilet.jpg", cap: "Gilet haute visibilité GTGI (fourni)." }, { src: "img/gilet_dos.jpg", cap: "Veste haute visibilité GTGI, vue de dos (fournie)." }] },
-  { l: "sec-2", at: "end", row: true, figs: [{ svg: "travaux", cap: "« Attention travaux »" }, { svg: "v60", cap: "Limitation à 60 km/h (hors localité)" }, { svg: "triopan", cap: "Triopan « Travaux 2 km »" }] },
-  { l: "sec-3", at: "<h4>Hiver</h4>", row: true, figs: [{ src: "img/climat_temp.jpg", cap: "Températures moyennes de novembre à mars (Payerne, normales 1991-2020)." }, { src: "img/climat_precip.jpg", cap: "Précipitations, jours de gel et jours d'hiver." }] },
-  { l: "sec-3", at: "<h4>Vibrateurs</h4>", figs: [{ src: "img/markiv.jpg", cap: "Vibrateur IVI Mark IV utilisé sur le projet : on ne s'en approche pas sans y être autorisé." }] },
+  { l: "sec-2", at: "end", row: true, figs: [{ src: "img/gilet.jpg", cap: "Gilet haute visibilité GTGI (fourni)." }, { src: "img/gilet_dos.jpg", cap: "Veste haute visibilité GTGI, vue de dos (fournie)." }] },
+  { l: "sec-5", at: "<h4>Forêt et hiver</h4>", row: true, figs: [{ src: "img/climat_temp.jpg", cap: "Températures moyennes de novembre à mars (Payerne, normales 1991-2020)." }, { src: "img/climat_precip.jpg", cap: "Précipitations, jours de gel et jours d'hiver." }] },
+  { l: "sec-6", at: "start", figs: [{ src: "img/markiv.jpg", cap: "Vibrateur IVI Mark IV utilisé sur le projet : un engin articulé, avec de nombreux angles morts." }] },
   { l: "topo-1", at: "</ul>", row: true, figs: [{ src: "img/topo_foret.jpg", cap: "Points à implanter en forêt : récepteurs (vert) et sources (rose)." }, { src: "img/topo_ordre.jpg", cap: "Ordre de passage proposé, semaine par semaine (S1 à S5)." }] },
   { l: "topo-1", at: "end", row: true, figs: [{ src: "img/r12i.jpg", cap: "GNSS Trimble R12i" }, { src: "img/rs4.jpg", cap: "GNSS Emlid Reach RS4" }, { src: "img/s5.jpg", cap: "Station totale Trimble S5" }] },
   { l: "topo-3", at: "start", row: true, figs: [{ svg: "flag_bleu", cap: "Receiver = bleu" }, { svg: "flag_rouge", cap: "Source = rouge" }, { svg: "sucette", cap: "Animaux = sucette" }] },
@@ -61,7 +64,9 @@ APP.QUIZ_IMG = {
   ],
   securite: [
     { img: "img/gilet_dos.jpg", q: "Ce vêtement haute visibilité…", a: ["est fourni par le projet", "doit être acheté par chacun", "n'est porté que la nuit", "est facultatif en forêt"], c: 0, why: "Haute visibilité, gants, protections auditives et frontales sont fournis ; pas les chaussures." },
-    { img: "svg:travaux", q: "Où se pose ce panneau quand on travaille en bord de route ?", a: ["En amont et en aval de la zone, côté sens de circulation", "Uniquement sur le véhicule", "Seulement en forêt", "Au milieu de la route"], c: 0, why: "Un panneau en amont, un en aval ; plus 60 km/h hors localité." },
+    { img: "svg:travaux", q: "Que signale ce panneau ?", a: ["Des travaux sur la route (chantier)", "Un passage pour piétons", "Une zone de jeux pour enfants", "Une chute de pierres"], c: 0, why: "Panneau « Travaux » : un ouvrier qui pelle un tas de terre. Hors localité, on le pose à 150-250 m avec le 60 km/h ; en localité, au plus à 50 m." },
+    { img: "svg:fin60", q: "Que signifie ce panneau ?", a: ["Fin de la limitation à 60 km/h", "Vitesse minimale 60 km/h", "Interdit aux véhicules de plus de 60 t", "Limitation à 60 km/h"], c: 0, why: "À ne jamais poser dans une zone déjà limitée plus bas, par exemple dans un village." },
+    { img: "svg:palette", q: "Un traffic control vous montre la face rouge de sa palette :", a: ["Je m'arrête", "Je passe doucement", "Je klaxonne et je passe", "Je fais demi-tour"], c: 0, why: "Rouge = arrêt, vert = on passe. La circulation est réglée avec 2 palettes." },
     { img: "img/markiv.jpg", q: "Ce camion vibre près de vous. Que faites-vous ?", a: ["Je reste à distance, sauf autorisation", "Je m'approche pour regarder la plaque", "Je passe devant pour gagner du temps", "Je touche la plaque pour sentir la vibration"], c: 0, why: "Personne ne s'approche d'un vibrateur sans y être autorisé." }
   ],
   topo: [
@@ -84,7 +89,7 @@ APP.QUIZ_IMG = {
   ],
   traffic: [
     { img: "svg:v60", q: "Quand ajoute-t-on ce panneau autour du chantier ?", a: ["Hors localité", "Seulement en ville", "Uniquement de jour", "Jamais"], c: 0, why: "Hors localité, réduction de vitesse à 60 km/h." },
-    { img: "img/securite_route.jpg", q: "Sur ce schéma, à quelle distance minimale sont les panneaux hors localité ?", a: ["150 m", "50 m", "20 m", "500 m"], c: 0, why: "50 m en localité, 150 m hors localité." }
+    { img: "img/securite_route.jpg", q: "Sur ce schéma, à quelle distance minimale sont les panneaux hors localité ?", a: ["150 m", "50 m", "20 m", "500 m"], c: 0, why: "Au plus 50 m en localité, 150 à 250 m hors localité (schémas DGMR du PHSSE)." }
   ],
   bf: [
     { img: "img/zone_bf.jpg", q: "La zone rose sur cette carte correspond à…", a: ["la zone tirée une seconde fois en basse fréquence", "une zone NO GO", "la zone airgun", "la zone déjà terminée"], c: 0, why: "Grille de 120 m, 2 flottes de 3 vibros, sweep 15 s." }
@@ -116,5 +121,6 @@ APP.QUIZ_IMG = {
       });
     }
   });
+  for (var mid2 in APP.MODULES) APP.MODULES[mid2].lessons.forEach(function (ls) { ls.html = ls.html.replace(/\{\{svg:([a-z0-9_]+)\}\}/g, function (m0, n) { return APP.SVG[n] || ""; }); });
   for (var k in APP.QUIZ_IMG) if (APP.MODULES[k]) APP.MODULES[k].quiz = APP.MODULES[k].quiz.concat(APP.QUIZ_IMG[k]);
 })();
