@@ -436,3 +436,9 @@ body.page-carte .main{max-width:none}
 
 /* ---------- Suivi (v11) ---------- */
 .gate-note{font-size:12px;color:var(--muted);line-height:1.45;margin:12px 0 0}
+
+/* ---------- Langue et multi-postes (v14) ---------- */
+.lang-pick{display:flex;justify-content:flex-end;gap:6px;margin:-6px 0 4px}
+.lang-pick .lp{border:1px solid var(--line);background:#fff;border-radius:20px;padding:4px 12px;font-size:12.5px;font-weight:600;color:var(--slate);cursor:pointer}
+.lang-pick .lp.on{background:var(--night);border-color:var(--night);color:#fff}
+.gate-hint{font-size:12.5px;color:var(--muted);margin:-2px 0 8px}
