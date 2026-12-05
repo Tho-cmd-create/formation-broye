@@ -450,3 +450,19 @@ body.page-carte .main{max-width:none}
 .epi .on{background:#fff4d6}
 .epi th.on{background:#f6c453;color:#3a2c00}
 .epi-box .callout{margin-bottom:8px}
+
+/* À retenir */
+.ess-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.ess-home{display:grid;gap:4px;border-left:5px solid #e8b400}
+.ess-home h2{display:flex;align-items:center;gap:8px;margin:0}
+.ess-home .ess-links{margin:6px 0 0}
+.ess-card{border-top:5px solid var(--c);scroll-margin-top:16px;margin-bottom:18px}
+.ess-card h2{display:flex;align-items:center;gap:10px;color:var(--c)}
+.ess-key{margin:10px 0 14px}
+.ess-split{display:grid;grid-template-columns:1fr 170px;gap:18px;align-items:start}
+.ess-qr{margin:0;text-align:center}
+.ess-qr img{width:160px;height:160px;image-rendering:pixelated;border:1px solid var(--line);border-radius:10px;background:#fff;padding:6px}
+.ess-qr figcaption{font-size:12px;color:var(--slate)}
+@media(max-width:640px){.ess-split{grid-template-columns:1fr}.ess-qr img{width:140px;height:140px}}
+.figs.row.compact{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.figs.compact .fig img{max-height:300px}

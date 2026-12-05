@@ -253,7 +253,7 @@
     "Lecture": "Reading", "Vos modules": "Your modules",
     "du ": "from ", " au ": " to ", "le ": "on ", " · du ": " · from ", " pers.": " people", "Semaine ": "Week ",
     " a suivi le parcours de formation du poste ": " has completed the training course for the job ",
-    "Contacts & urgences": "Contacts & emergencies", "Bonjour ": "Hello ", "parcours": "training", "Bravo !": "Well done!",
+    "Contacts & urgences": "Contacts & emergencies", "À retenir": "Key info", "Bonjour ": "Hello ", "parcours": "training", "Bravo !": "Well done!",
     "J-": "D-", " min de lecture": " min read", "F1 orange · F2 violet · F3 vert": "F1 orange · F2 purple · F3 green",
     "Carte ": "Card ", " Continuer": " Continue", " Imprimer / PDF": " Print / PDF", " tirs airgun": " airgun shots",
     "Flotte ": "Fleet ", "Question ": "Question "

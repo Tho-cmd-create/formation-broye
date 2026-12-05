@@ -40,6 +40,7 @@ APP.ILLUS = [
   { l: "topo-5", at: "start", figs: [{ src: "img/markiv.jpg", cap: "The Mark IV: 2.44 m wide, 3.34 m at the mast, 8 m long." }] },
   { l: "topo-6", at: "start", figs: [{ src: "docs/survey_rules_p2.png", cap: "The \"Survey field rules\" sheet, page 2: vibro access and safety." }] },
   { l: "nod-1", at: "<h4>Three ways to plant it</h4>", row: true, figs: [{ src: "img/stryde.jpg", cap: "A Stryde node in the grass: small, orange, with its information sticker." }, { src: "img/stryde_specs.jpg", cap: "Node data sheet (actual size on the right)." }] },
+  { l: "ppv-3", at: "</ol>", row: true, figs: [{ src: "img/ppv_batiment.jpg", cap: "Against the building: the ideal spot for the measurement." }, { src: "img/ppv_route.jpg", cap: "Measuring against the building is impossible: set up at an equivalent distance, on the road or pavement." }] },
   { l: "vib-1", at: "<h4>One fleet = 7 people</h4>", row: true, figs: [{ src: "img/markiv.jpg", cap: "Mark IV in vibrating position: the baseplate is lowered to the ground." }, { src: "img/markiv_fiche.jpg", cap: "Manufacturer's sheet (IVI)." }] },
   { l: "vib-2", at: "<h4>Separation between fleets</h4>", figs: [{ src: "img/sweeps.jpg", cap: "The two sweeps: production BB 8001 (5→85 Hz in 36 s, green) and low frequency LF 8003 (15 s, orange)." }] },
   { l: "ppv-1", at: "<h4>The VSS 40 312 standard</h4>", figs: [{ src: "img/vms.jpg", cap: "The GSI VMS measuring device (3 axes)." }] },
@@ -77,7 +78,7 @@ APP.QUIZ_IMG = {
   ],
   nodes: [
     { img: "img/stryde.jpg", q: "What is this object?", a: ["A Stryde node (seismic sensor)", "A site GPS beacon", "A PPV device", "A survey stake"], c: 0, why: "150 g, single component, ≈ 28 days of battery." },
-    { img: "img/stryde.jpg", q: "Should this node stay sitting on the ground like this if it can be pushed in?", a: ["No, push it in bare for good coupling", "Yes, laid flat is enough", "Yes, it is better for the GPS", "No, it must go on a base plate"], c: 0, why: "Pushed in bare = best solution; the base plate is to be avoided." }
+    { img: "img/stryde.jpg", q: "Should this node stay sitting on the ground like this if it can be pushed in?", a: ["No, push it in bare for good coupling", "Yes, laid flat is enough", "Yes, it is better for the GPS", "No, lay it in the grass"], c: 0, why: "Pushed in bare = best solution. No base plates on this project." }
   ],
   vibro: [
     { img: "img/markiv.jpg", q: "In normal mode, how many of these vibrators make up a fleet?", a: ["2", "1", "3", "6"], c: 0, why: "3 fleets of 2; in LF, 2 fleets of 3." },

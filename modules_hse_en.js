@@ -121,8 +121,8 @@ APP.MODULES = APP.MODULES || {};
         <table class="tbl small">
           <tr><th>Slope (checked beforehand on swisstopo)</th><th>Rule</th></tr>
           <tr><td>under 30°</td><td>work with care</td></tr>
-          <tr><td>30° to 35°</td><td>work <b>uphill</b>, with a <b>rope as a handrail</b></td></tr>
-          <tr><td>over 35°</td><td><b>NO WORK</b> (or work supervised by a professional rope technician); try to move the point with the agreement of preplot and permitting</td></tr>
+          <tr><td>30° to 35°</td><td>only <b>if you feel comfortable</b>; otherwise tell the team leader</td></tr>
+          <tr><td>over 35°</td><td><b>FORBIDDEN</b>; try to move the point with the agreement of preplot and permitting</td></tr>
         </table>
         <h4>Buddy system</h4>
         <p>On steep slopes, in forest and in remote areas (poor phone coverage, few people around): <b>work in pairs</b>, or at least within <b>radio</b> range of each other at all times.</p>
@@ -219,8 +219,8 @@ APP.MODULES = APP.MODULES || {};
       { q: "Small paved road without a white centre line, outside built-up areas:", a: ["50 km/h at most", "80 km/h", "The posted limit, even 80", "30 km/h"], c: 0, why: "Project rule." },
       { q: "You are driving alone and need to change route on your phone:", a: ["I stop, set the map, then put the phone in its holder", "I do it while driving slowly", "I hold the phone on the steering wheel", "I do it at a red light"], c: 0, why: "No phone in hand while driving." },
       { q: "Manoeuvring in a tight space:", a: ["Always with someone guiding from outside", "Alone, slowly", "With the radio on", "Forbidden"], c: 0, why: "Mandatory under the HSSE plan." },
-      { q: "A 32° slope to cross to lay a sensor:", a: ["Uphill, with a rope as a handrail", "Forbidden in all cases", "Free if the ground is dry", "Downhill, without equipment"], c: 0, why: "30-35°: uphill with a handrail; > 35°: no work." },
-      { q: "A 38° slope:", a: ["No work (or a rope technician): try to move the point with preplot and permitting", "Rope as a handrail", "Go in pairs", "Go at night, it is cooler"], c: 0, why: "Over 35°, no work." },
+      { q: "A 32° slope to cross to lay a sensor:", a: ["Only if I feel comfortable, otherwise I tell the team leader", "Forbidden in all cases", "Free if the ground is dry", "Downhill, without equipment"], c: 0, why: "Above 30°: only if comfortable; above 35°: forbidden." },
+      { q: "A 38° slope:", a: ["Forbidden: try to move the point with preplot and permitting", "Allowed uphill", "Go in pairs", "Go at night, it is cooler"], c: 0, why: "Over 35°, no work." },
       { q: "In forest, in an area with no phone coverage:", a: ["Buddy system: in pairs, or within radio range at all times", "Everyone goes their own way to be faster", "Go alone and report in the evening", "Only go at night"], c: 0, why: "Buddy system rule." },
       { q: "A 25 kg crate to load:", a: ["I carry it with someone else (or a machine)", "I carry it alone, bending my back", "I drag it on the ground", "I throw it into the vehicle"], c: 0, why: "Never lift more than 20 kg on your own." },
       { q: "Minimum distance between onlookers and the vibrator trucks?", a: ["5 m, out of their path", "1 m", "50 cm", "None if the truck is stopped"], c: 0, why: "Ideally on the other side of the road." },
@@ -256,7 +256,7 @@ APP.MODULES = APP.MODULES || {};
       { id: "hr-2", title: "Forest, slopes and remote areas", min: 5, html: `
         <ul>
           <li><b>Before setting off</b> to a sloping sector: check the slope on swisstopo (slope classes above 30°).</li>
-          <li><b>30-35°</b>: uphill only, rope as a handrail. <b>Over 35°</b>: do not go. Report the point so it can be moved with the agreement of preplot and permitting.</li>
+          <li><b>30-35°</b>: only if you feel comfortable, otherwise tell the team leader. <b>Over 35°</b>: do not go. Report the point so it can be moved with the agreement of preplot and permitting.</li>
           <li><b>Buddy system</b> in forest, on slopes and in remote areas: in pairs or within radio range. Everyone knows where the other is.</li>
           <li><b>Hunting</b>: find out about the day's drives, stay visible and audible. <b>Logging</b>: do not go in; go around or come back later.</li>
           <li><b>Winter</b>: roots, wet leaves, frost. Adapt your pace, do not run. <b>Get out of the forest before dark</b> (sunset around 16:45 in December).</li>
@@ -277,7 +277,7 @@ APP.MODULES = APP.MODULES || {};
       { q: "Same job, but in a village:", a: ["\"Roadworks\" no more than 50 m away, on each side", "\"Roadworks\" at 250 m + 60 km/h", "No signs inside built-up areas", "Just the vest"], c: 0, why: "Inside built-up areas: max 50 m." },
       { q: "Where do you walk along the road?", a: ["On the verge, never with your back to the traffic for long", "On the carriageway, it is flatter", "In the middle, to be seen", "On the white line"], c: 0, why: "Never on the carriageway." },
       { q: "Before tackling a steep sector, I check the slope…", a: ["on swisstopo (classes above 30°)", "by eye once there", "by asking a local", "I do not check"], c: 0, why: "Slope check mandatory before work." },
-      { q: "A point falls on a slope over 35°:", a: ["I do not go and I report it so it can be moved", "I go with a rope", "I go alone, carefully", "I lay it at the bottom without saying anything"], c: 0, why: "Moved with the agreement of preplot and permitting." },
+      { q: "A point falls on a slope over 35°:", a: ["I do not go and I report it so it can be moved", "I go uphill", "I go alone, carefully", "I lay it at the bottom without saying anything"], c: 0, why: "Moved with the agreement of preplot and permitting." },
       { q: "3 points left in the forest, sunset in 20 minutes:", a: ["I leave the forest and do them tomorrow", "I do them by head torch", "I do them running", "I lay them anywhere"], c: 0, why: "Get out of the forest before dark." },
       { q: "You hear shots and dogs near your line:", a: ["Probably a hunt: I move away, stay visible and tell my team leader", "I carry on, they will see me", "I hide", "I walk through the woods to find the hunters"], c: 0, why: "Hunting season: find out, be seen." },
       { q: "Your bag of sensors weighs 28 kg:", a: ["I split it or we carry it together", "I carry it alone, it is quicker", "I drag it", "I leave half by the roadside"], c: 0, why: "Over 20 kg: with others." }

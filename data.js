@@ -42,7 +42,7 @@ APP.PROJET = {
     { d: "2027-03-31", t: "Livraison des données terrain", c: "audit" }
   ],
   lieux: [
-    { n: "Base logistique — Payerne", ll: [46.8205, 6.9380], d: "Départ et retour des équipes de jour, stockage et téléchargement des capteurs." },
+    { n: "Base logistique — Payerne", ll: [46.81439, 6.93151], d: "Halle K, site swisspor, Rue de la Boverie 51. Départ et retour des équipes de jour, stockage et téléchargement des capteurs." },
     { n: "Bureaux GTGI — Yverdon-les-Bains", ll: [46.7785, 6.6410], d: "Siège, salle de réunion, observer de nuit, 8 NESTs (jusqu'à 3 600 capteurs/jour)." },
     { n: "Base lacustre — Estavayer-le-Lac", ll: [46.8490, 6.8460], d: "Opérations sur le lac de Neuchâtel (S3)." },
     { n: "Base lacustre — Vully-les-Lacs", ll: [46.9440, 7.0750], d: "Opérations sur le lac de Morat (S3)." },
@@ -69,7 +69,7 @@ APP.POSTES = [
     mission: "Conduire et appuyer les topographes : transport, marquage, consommables (flags, sprays, jalons), aide au déchargement des données.",
     modules: ["topo"] },
   { id: "linecrew", g: "spread", label: "Line crew — pose & ramassage", shift: "Jour", periode: "07.12 → 06.03", effectif: "5 équipes en déc., 7 en janv., 10 en production",
-    mission: "Poser, allumer et assigner les nodes, puis les ramasser. Une équipe = 1 chauffeur, 1 spécialiste Stryde, 1 topographe, 1 aide.",
+    mission: "Poser, allumer et assigner les nodes, puis les ramasser. Une équipe = chef d'équipe / topographe, chauffeur, troueur / planteur, porteur / initialiseur ; 240 poses max par jour.",
     modules: ["nodes"] },
   { id: "relayout", g: "spread", label: "Crew pickup / relayout", shift: "Jour", periode: "18.01 → 04.03", effectif: "9 (3 équipes de 3)",
     mission: "Échanger (harvest) les capteurs en cours d'acquisition avant la fin de leur batterie, selon le planning de rotation fourni 24 h à l'avance.",

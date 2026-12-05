@@ -38,7 +38,7 @@ APP.PROJET = {
     { d: "2027-03-31", t: "Field data delivery", c: "audit" }
   ],
   lieux: [
-    { n: "Logistics base — Payerne", ll: [46.8205, 6.9380], d: "Departure and return of day crews, sensor storage and download." },
+    { n: "Logistics base — Payerne", ll: [46.81439, 6.93151], d: "Building K, swisspor site, Rue de la Boverie 51. Departure and return of day crews, sensor storage and download." },
     { n: "GTGI offices — Yverdon-les-Bains", ll: [46.7785, 6.6410], d: "Head office, meeting room, night observer, 8 NESTs (up to 3,600 sensors per day)." },
     { n: "Lake base — Estavayer-le-Lac", ll: [46.8490, 6.8460], d: "Operations on Lake Neuchâtel (S3)." },
     { n: "Lake base — Vully-les-Lacs", ll: [46.9440, 7.0750], d: "Operations on Lake Morat (S3)." },
@@ -63,7 +63,7 @@ APP.POSTES = [
     mission: "Drive and support the surveyors: transport, marking, consumables (flags, sprays, stakes), help with data download.",
     modules: ["topo"] },
   { id: "linecrew", g: "spread", label: "Line crew — layout & pickup", shift: "Day", periode: "07.12 → 06.03", effectif: "5 crews in Dec., 7 in Jan., 10 in production",
-    mission: "Lay out, switch on and assign the nodes, then pick them up. One crew = 1 driver, 1 Stryde specialist, 1 surveyor, 1 helper.",
+    mission: "Lay out, switch on and assign the nodes, then pick them up. One crew = team leader / surveyor, driver, hole digger / planter, carrier / initialiser; max 240 nodes per day.",
     modules: ["nodes"] },
   { id: "relayout", g: "spread", label: "Crew pickup / relayout", shift: "Day", periode: "18.01 → 04.03", effectif: "9 (3 crews of 3)",
     mission: "Exchange (harvest) sensors during acquisition before their battery runs out, following the rotation plan issued 24 h ahead.",

@@ -122,8 +122,8 @@ APP.MODULES = APP.MODULES || {};
         <table class="tbl small">
           <tr><th>Pente (vérifiée avant sur swisstopo)</th><th>Règle</th></tr>
           <tr><td>moins de 30°</td><td>intervention avec prudence</td></tr>
-          <tr><td>30° à 35°</td><td>intervention <b>en montée</b>, avec une <b>corde en main courante</b></td></tr>
-          <tr><td>plus de 35°</td><td><b>PAS D'INTERVENTION</b> (ou travail supervisé par un cordiste professionnel) ; on essaie de déplacer le point avec l'accord du preplot et du permittage</td></tr>
+          <tr><td>30° à 35°</td><td>seulement <b>si l'on est à l'aise</b> ; sinon, on le dit au chef</td></tr>
+          <tr><td>plus de 35°</td><td><b>INTERDIT</b> ; on essaie de déplacer le point avec l'accord du preplot et du permittage</td></tr>
         </table>
         <h4>Buddy system</h4>
         <p>En forte pente, en forêt et dans les zones isolées (peu de réseau, peu de passage) : <b>on travaille en binôme</b>, ou au minimum à une distance qui permet de se parler <b>à la radio</b> à tout moment.</p>
@@ -220,8 +220,8 @@ APP.MODULES = APP.MODULES || {};
       { q: "Petite route goudronnée sans ligne blanche centrale, hors localité :", a: ["50 km/h au maximum", "80 km/h", "La limitation affichée, même 80", "30 km/h"], c: 0, why: "Règle propre au projet." },
       { q: "Vous êtes seul au volant et devez changer d'itinéraire sur votre téléphone :", a: ["Je m'arrête, je règle la carte, puis je fixe le téléphone sur son support", "Je le fais en roulant doucement", "Je tiens le téléphone sur le volant", "Je le fais au feu rouge"], c: 0, why: "Téléphone en main interdit en conduisant." },
       { q: "Manœuvre dans un espace restreint :", a: ["Toujours avec une aide extérieure", "Seul, en allant doucement", "Avec la radio allumée", "Interdite"], c: 0, why: "Obligatoire selon le PHSSE." },
-      { q: "Pente de 32° à franchir pour poser un capteur :", a: ["En montée, avec une corde en main courante", "Interdit dans tous les cas", "Libre si le sol est sec", "En descente, sans matériel"], c: 0, why: "30-35° : montée avec main courante ; > 35° : pas d'intervention." },
-      { q: "Pente de 38° :", a: ["Pas d'intervention (ou cordiste) : on essaie de déplacer le point avec le preplot et le permittage", "Corde en main courante", "On passe en binôme", "On passe la nuit, il fait moins chaud"], c: 0, why: "Au-delà de 35°, pas d'intervention." },
+      { q: "Pente de 32° à franchir pour poser un capteur :", a: ["Seulement si je suis à l'aise, sinon je le dis au chef", "Interdit dans tous les cas", "Libre si le sol est sec", "En descente, sans matériel"], c: 0, why: "Au-delà de 30° : seulement si l'on est à l'aise ; au-delà de 35° : interdit." },
+      { q: "Pente de 38° :", a: ["Interdit : on essaie de déplacer le point avec le preplot et le permittage", "Autorisé en montée", "On passe en binôme", "On passe la nuit, il fait moins chaud"], c: 0, why: "Au-delà de 35°, interdit." },
       { q: "En forêt, zone sans réseau téléphonique :", a: ["Buddy system : en binôme, ou à portée de radio en permanence", "Chacun part de son côté pour aller plus vite", "On y va seul mais on prévient le soir", "On y va uniquement de nuit"], c: 0, why: "Règle du buddy system." },
       { q: "Une caisse de 25 kg à charger :", a: ["Je la porte à deux (ou avec un engin)", "Je la porte seul en pliant le dos", "Je la traîne au sol", "Je la lance dans le véhicule"], c: 0, why: "Interdit de lever seul plus de 20 kg." },
       { q: "Distance minimale entre des curieux et les camions vibrateurs ?", a: ["5 m, hors de l'axe de déplacement", "1 m", "50 cm", "Aucune si le camion est à l'arrêt"], c: 0, why: "Idéalement de l'autre côté de la route." },
@@ -257,7 +257,7 @@ APP.MODULES = APP.MODULES || {};
       { id: "hr-2", title: "Forêt, pentes et zones isolées", min: 5, html: `
         <ul>
           <li><b>Avant de partir</b> sur un secteur en pente : vérifier la pente sur swisstopo (classes de pente au-delà de 30°).</li>
-          <li><b>30-35°</b> : uniquement en montée, corde en main courante. <b>Plus de 35°</b> : on n'y va pas. On signale le point pour qu'il soit déplacé avec l'accord du preplot et du permittage.</li>
+          <li><b>30-35°</b> : seulement si l'on est à l'aise, sinon on le dit au chef. <b>Plus de 35°</b> : on n'y va pas. On signale le point pour qu'il soit déplacé avec l'accord du preplot et du permittage.</li>
           <li><b>Buddy system</b> en forêt, en pente et dans les zones isolées : en binôme ou à portée de radio. Chacun sait où est l'autre.</li>
           <li><b>Chasse</b> : se renseigner sur les battues du jour, rester visible et audible. <b>Bûcheronnage</b> : on n'entre pas, on contourne ou on revient plus tard.</li>
           <li><b>Hiver</b> : racines, feuilles mouillées, gel. On adapte son allure, on ne court pas. <b>Sortir de forêt avant la nuit</b> (coucher du soleil vers 16h45 en décembre).</li>
@@ -278,7 +278,7 @@ APP.MODULES = APP.MODULES || {};
       { q: "Même chantier, mais dans un village :", a: ["« Travaux » au plus à 50 m, de chaque côté", "« Travaux » à 250 m + 60 km/h", "Pas de panneau en localité", "Seulement le gilet"], c: 0, why: "En localité : max 50 m." },
       { q: "Où marcher le long de la route ?", a: ["Sur la banquette, sans tourner le dos longtemps au trafic", "Sur la chaussée, c'est plus plat", "Au milieu, pour être vu", "Sur la ligne blanche"], c: 0, why: "Jamais sur la chaussée." },
       { q: "Avant d'attaquer un secteur pentu, je vérifie la pente…", a: ["sur swisstopo (classes au-delà de 30°)", "à l'œil une fois sur place", "en demandant à un riverain", "je ne vérifie pas"], c: 0, why: "Analyse de pente obligatoire avant intervention." },
-      { q: "Un point tombe dans une pente à plus de 35° :", a: ["Je n'y vais pas et je le signale pour qu'il soit déplacé", "J'y vais avec une corde", "J'y vais seul en faisant attention", "Je le pose en bas sans rien dire"], c: 0, why: "Déplacement avec l'accord du preplot et du permittage." },
+      { q: "Un point tombe dans une pente à plus de 35° :", a: ["Je n'y vais pas et je le signale pour qu'il soit déplacé", "J'y vais en montée", "J'y vais seul en faisant attention", "Je le pose en bas sans rien dire"], c: 0, why: "Déplacement avec l'accord du preplot et du permittage." },
       { q: "Il reste 3 points en forêt, le soleil se couche dans 20 minutes :", a: ["Je sors de la forêt et je les reprends demain", "Je les fais à la frontale", "Je les fais en courant", "Je les pose n'importe où"], c: 0, why: "Sortir de forêt avant la nuit." },
       { q: "Vous entendez des coups de feu et des chiens près de votre ligne :", a: ["Battue probable : je m'éloigne, je reste visible et je préviens mon chef", "Je continue, ils me verront", "Je me cache", "Je vais voir les chasseurs à travers bois"], c: 0, why: "Période de chasse : se renseigner, être vu." },
       { q: "Votre sac de capteurs pèse 28 kg :", a: ["Je le répartis ou on le porte à plusieurs", "Je le porte seul, c'est plus rapide", "Je le traîne", "J'en laisse la moitié au bord de la route"], c: 0, why: "Plus de 20 kg : à plusieurs." }

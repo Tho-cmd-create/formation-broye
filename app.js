@@ -56,7 +56,8 @@
     key: 'M8 15m-4 0a4 4 0 108 0 4 4 0 10-8 0 M11 12l9-9 M17 6l3 3', boat: 'M3 16l2 4h14l2-4z M12 3v13 M12 4l6 9h-6', box: 'M3 7l9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4 M12 11v10',
     check: 'M20 6L9 17l-5-5', clock: 'M12 12m-9 0a9 9 0 1018 0 9 9 0 10-18 0 M12 7v5l3 2', lock: 'M6 11h12v10H6z M8 11V7a4 4 0 018 0v4',
     map: 'M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z M9 4v14 M15 6v14', layers: 'M12 3l9 5-9 5-9-5z M3 13l9 5 9-5', locate: 'M12 12m-3 0a3 3 0 106 0 3 3 0 10-6 0 M12 2v3 M12 19v3 M2 12h3 M19 12h3',
-    print: 'M6 9V3h12v6 M6 18H4v-7h16v7h-2 M6 14h12v7H6z', play: 'M7 4l13 8-13 8z', logout: 'M15 4h4v16h-4 M10 8l-4 4 4 4 M6 12h10', menu: 'M4 6h16M4 12h16M4 18h16'
+    print: 'M6 9V3h12v6 M6 18H4v-7h16v7h-2 M6 14h12v7H6z', play: 'M7 4l13 8-13 8z', logout: 'M15 4h4v16h-4 M10 8l-4 4 4 4 M6 12h10', menu: 'M4 6h16M4 12h16M4 18h16',
+    star: 'M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5l-5.5 2.9 1-6.3L3 9.7l6.2-.9z', pin: 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z M12 10m-2.5 0a2.5 2.5 0 105 0 2.5 2.5 0 10-5 0'
   };
   function ic(n) {
     var p = ICONS[n] || ICONS.file, s = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">';
@@ -215,6 +216,7 @@
   /* ---------------- Layout ---------------- */
   var ROUTES = [
     { id: "accueil", label: T("Accueil"), icon: "home" },
+    { id: "essentiel", label: T("À retenir"), icon: "star" },
     { id: "parcours", label: T("Mon parcours"), icon: "route" },
     { id: "projet", label: T("Le projet"), icon: "globe" },
     { id: "planning", label: T("Planning"), icon: "calendar" },
@@ -271,7 +273,7 @@
     main.innerHTML = ""; window.scrollTo(0, 0);
     document.body.classList.toggle("page-carte", r === "carte");
     var V = { accueil: vAccueil, parcours: vParcours, module: vModule, lecon: vLecon, quiz: vQuiz, projet: vProjet, postes: vPostes, planning: vPlanning, carte: vCarte,
-      examen: vExamen, flashcards: vCards, glossaire: vGlossaire, contacts: vContacts, attestation: vAttestation }[r] || vAccueil;
+      examen: vExamen, flashcards: vCards, glossaire: vGlossaire, contacts: vContacts, attestation: vAttestation, essentiel: vEssentiel }[r] || vAccueil;
     V(arg);
     renderSideProgress();
   }
@@ -310,6 +312,12 @@
     hero.appendChild(el("div", { class: "hero-role" }, [el("span", { class: "chip", style: "--c:" + g.color }, g.label), el("h3", null, p.label),
       el("p", null, p.mission), el("div", { class: "kv" }, [el("span", null, T("Horaires")), el("b", null, p.shift)]), el("div", { class: "kv" }, [el("span", null, T("Période")), el("b", null, p.periode)])]));
     main.appendChild(hero);
+    if (A.ESSENTIEL) {
+      var qk = el("section", { class: "card pad ess-home" }, [el("div", null, [el("h2", null, [icon("star"), " " + A.ESSENTIEL.title]), el("p", { class: "muted" }, A.ESSENTIEL.sub)])]);
+      var qb = el("div", { class: "ess-links" });
+      A.ESSENTIEL.cards.forEach(function (c) { qb.appendChild(el("a", { class: "btn sm", href: "#essentiel/" + c.id, html: ic(c.icon) + " " + c.title.split(/ ?: /)[0] })); });
+      qk.appendChild(qb); main.appendChild(qk);
+    }
 
     var tiles = el("section", { class: "tiles" });
     tiles.appendChild(tile(j > 0 ? T("J-") + j : (j === 0 ? T("Jour J") : T("En cours")), T("avant le début de la production (18.01.2027)"), "clock"));
@@ -1090,6 +1098,21 @@
     main.appendChild(el("section", { class: "card pad" }, [el("h2", null, T("Hotline publique")), el("p", { class: "big" }, A.CONTACTS.hotline),
       el("p", { class: "muted" }, T("À donner aux riverains et au public : elle est gérée par les permitteurs."))]));
     main.appendChild(el("section", { class: "card pad" }, [el("h2", null, T("Bases")), el("ul", null, P.lieux.map(function (l) { return el("li", null, [el("b", null, l.n), " — " + l.d]); }))]));
+  }
+
+  /* ---------------- À retenir ---------------- */
+  function vEssentiel(arg) {
+    var E = A.ESSENTIEL; if (!E) return vAccueil();
+    main.appendChild(header(E.title, E.sub));
+    var nav = el("div", { class: "ess-links noprint" });
+    E.cards.forEach(function (c) { nav.appendChild(el("button", { class: "btn sm", onClick: function () { document.getElementById(c.id).scrollIntoView({ behavior: "smooth", block: "start" }); }, html: ic(c.icon) + " " + c.title.split(/ ?: /)[0] })); });
+    main.appendChild(nav);
+    E.cards.forEach(function (c) {
+      var body = el("div", { class: "prose ess-body" }); body.innerHTML = c.html;
+      var sec = el("section", { class: "card pad ess-card", id: c.id, style: "--c:" + c.color }, [el("h2", null, [icon(c.icon), " " + c.title]), body]);
+      main.appendChild(sec); hydrate(body);
+    });
+    if (arg) setTimeout(function () { var t = document.getElementById(arg); if (t) t.scrollIntoView({ block: "start" }); }, 60);
   }
 
   /* ---------------- Attestation ---------------- */

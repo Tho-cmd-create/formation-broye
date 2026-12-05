@@ -221,7 +221,7 @@ APP.MODULES.securite = {
       <ul>
         <li><b>Hunting season</b>: high visibility, find out about drive hunts, make yourself seen.</li>
         <li><b>Logging sites</b>: never enter them.</li>
-        <li><b>Slopes</b>: from 30° to 35°, experienced staff with a hand-line rope and helmet; <b>above 35°, do not cross</b> (detour or skip).</li>
+        <li><b>Slopes</b>: above 30°, only if you feel comfortable; <b>above 35°, do not cross</b> (detour or skip).</li>
         <li><b>Ticks</b>: check yourself in the evening.</li>
       </ul>
       <h4>Winter</h4>
@@ -246,7 +246,7 @@ APP.MODULES.securite = {
     { q: "Which PPE is NOT provided by the project?", a: ["Safety or walking boots", "The high-visibility vest", "Gloves", "The head torch for night work"], c: 0, why: "Bring your own boots." },
     { q: "At the roadside, the work zone must be marked…", a: ["with one sign upstream and one downstream, on the traffic side", "only by the high-visibility vest", "with a single sign in front of the vehicle", "only at night"], c: 0, why: "Upstream + downstream, and 60 km/h outside built-up areas." },
     { q: "Outside built-up areas, you add speed limit signs at:", a: ["60 km/h", "30 km/h", "80 km/h", "50 km/h"], c: 0, why: "Limit of 60 km/h." },
-    { q: "A 38° slope on the line route:", a: ["Do not cross it: detour or skip", "Cross it with a rope", "Cross it if the ground is dry", "Cross it alone and quickly"], c: 0, why: "Above 35°, forbidden." },
+    { q: "A 38° slope on the line route:", a: ["Do not cross it: detour or skip", "Cross it uphill", "Cross it if the ground is dry", "Cross it alone and quickly"], c: 0, why: "Above 35°, forbidden." },
     { q: "You see a logging site on your route:", a: ["I never enter it and go around", "I go through quickly", "I go through if I wear a helmet", "I ask the loggers to stop"], c: 0, why: "Never enter a forestry work site." },
     { q: "Ambulance number in Switzerland?", a: ["144", "117", "118", "15"], c: 0, why: "144 ambulance, 117 police, 118 fire brigade, 1414 Rega." },
     { q: "Travelling by e-scooter:", a: ["Helmet and reflective vest mandatory", "Helmet only on the road", "Nothing mandatory for under 5 minutes", "Forbidden on the project"], c: 0, why: "Mandatory whatever the trip." },

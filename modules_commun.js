@@ -222,7 +222,7 @@ APP.MODULES.securite = {
       <ul>
         <li><b>Période de chasse</b> : haute visibilité, se renseigner sur les battues, se faire voir.</li>
         <li><b>Chantiers de bûcheronnage</b> : ne jamais y entrer.</li>
-        <li><b>Pentes</b> : de 30° à 35°, personnel expérimenté avec corde en main courante et casque ; <b>au-delà de 35°, on ne traverse pas</b> (détour ou skip).</li>
+        <li><b>Pentes</b> : au-delà de 30°, seulement si l'on est à l'aise ; <b>au-delà de 35°, on ne traverse pas</b> (détour ou skip).</li>
         <li><b>Tiques</b> : contrôle le soir.</li>
       </ul>
       <h4>Hiver</h4>
@@ -247,7 +247,7 @@ APP.MODULES.securite = {
     { q: "Quel EPI n'est PAS fourni par le projet ?", a: ["Les chaussures de sécurité ou de marche", "Le gilet haute visibilité", "Les gants", "La lampe frontale de nuit"], c: 0, why: "Les chaussures sont à apporter." },
     { q: "En bord de route, la zone de travail doit être signalée…", a: ["par un panneau en amont et un en aval, côté sens de circulation", "seulement par le gilet haute visibilité", "par un seul panneau devant le véhicule", "uniquement de nuit"], c: 0, why: "Amont + aval, et 60 km/h hors localité." },
     { q: "Hors localité, on ajoute des panneaux de limitation à :", a: ["60 km/h", "30 km/h", "80 km/h", "50 km/h"], c: 0, why: "Limitation à 60 km/h." },
-    { q: "Une pente de 38° sur le tracé d'une ligne :", a: ["On ne la traverse pas : détour ou skip", "On la traverse avec une corde", "On la traverse si le sol est sec", "On la traverse seul et vite"], c: 0, why: "Au-delà de 35°, interdit." },
+    { q: "Une pente de 38° sur le tracé d'une ligne :", a: ["On ne la traverse pas : détour ou skip", "On la traverse en montée", "On la traverse si le sol est sec", "On la traverse seul et vite"], c: 0, why: "Au-delà de 35°, interdit." },
     { q: "Vous voyez un chantier de bûcheronnage sur votre itinéraire :", a: ["Je n'y entre jamais et je contourne", "Je passe vite", "Je passe si je porte un casque", "Je demande aux bûcherons d'arrêter"], c: 0, why: "Ne jamais entrer dans un chantier forestier." },
     { q: "Numéro de l'ambulance en Suisse ?", a: ["144", "117", "118", "15"], c: 0, why: "144 ambulance, 117 police, 118 pompiers, 1414 Rega." },
     { q: "Déplacement en trottinette électrique :", a: ["Casque et gilet réfléchissant obligatoires", "Casque seulement sur route", "Rien d'obligatoire pour moins de 5 minutes", "Interdit sur le projet"], c: 0, why: "Obligatoires quel que soit le trajet." },

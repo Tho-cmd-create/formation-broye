@@ -123,60 +123,97 @@ APP.MODULES.topo = {
 /* ---------------- NODES / LINE CREW ---------------- */
 APP.MODULES.nodes = {
   title: "Node layout & pickup", icon: "node", color: "#2f8f83",
-  intro: "The Stryde sensor, how to lay it out, assign it and pick it up without losing data.",
+  intro: "The nodes, how to lay them out, assign them and pick them up without losing data.",
   lessons: [
-    { id: "nod-1", title: "The Stryde sensor", min: 4, html: `
+    { id: "nod-1", title: "The nodes", min: 5, html: `
       <ul>
-        <li><b>Single-component (vertical)</b> sensor, 41 × 129 mm, <b>150 g</b>.</li>
+        <li><b>1-component (vertical)</b> sensor, 41 × 129 mm, <b>150 g</b>.</li>
         <li>Records <b>24/7</b>, 2 ms sampling, 16 dB gain; battery ≈ <b>28 days</b>.</li>
-        <li>Recording is scheduled to start on <b>17/01/2027 at 18:00</b>.</li>
+        <li>Scheduled recording start: <b>17/01/2027 at 18:00</b>.</li>
+      </ul>
+      <h4>V6 or V7: don't mix them up</h4>
+      <table class="tbl small">
+        <tr><th></th><th>V6 node</th><th>V7 node</th></tr>
+        <tr><td>Marking</td><td>underside painted <b>yellow</b></td><td>underside painted <b>blue</b></td></tr>
+        <tr><td>GPS</td><td>older, less accurate</td><td>better GPS</td></tr>
+        <tr><td>Where to plant it</td><td><b>in open fields</b> or <b>on a spike</b></td><td>where it has to be <b>half-buried</b> (semi-buried)</td></tr>
+      </table>
+      <ul>
+        <li><b>Never mix V6 and V7 in the same rack</b>: 1 V6 log and 1 V7 log.</li>
+        <li><b>Never slide racks</b> over each other.</li>
       </ul>
       <h4>Three ways to plant it</h4>
       <ol>
-        <li><b>Pushed in bare</b>: the best solution, to be used wherever possible.</li>
-        <li><b>With a steel spike</b>: hard ground, urban areas where drilling is allowed.</li>
-        <li><b>On a base plate</b>: only where you cannot drill, to be avoided.</li>
+        <li><b>Pushed in bare</b>: the best option, use it wherever possible.</li>
+        <li><b>Buried or half-buried with the crowbar</b>: make the hole, set the node perfectly vertical, fill in and tamp down.</li>
+        <li><b>On a spike</b> (steel rod): hard ground, and in town where drilling is allowed.</li>
       </ol>
-      <p>The goal is always the <b>best coupling with the ground</b>, while respecting the permits.</p>
-      <h4>The fleet of sensors</h4>
-      <p>47,000 sensors: Geo2X ≈ 12,000, S3 21,000, Stryde 14,000. Layout order: <b>Geo2X, then S3, then Stryde</b>. A rented Stryde is exchanged before <b>28 days</b> on the ground. A reserve of <b>750 sensors</b> stays at the base.</p>` },
-    { id: "nod-2", title: "Layout", min: 5, html: `
-      <h4>The crew</h4>
-      <p>4 people: <b>1 driver, 1 Stryde specialist, 1 surveyor, 1 helper</b>. In the open, staking, layout and measuring the final position are done <b>at the same time</b>. In forest, sensors are laid on the pre-staked points.</p>
-      <h4>At every sensor</h4>
+      <p><b>No base plates on this project.</b> The goal is always the <b>best coupling with the ground</b>, within the permits.</p>
+      <h4>The fleet</h4>
+      <p>47,000 sensors: Geo2X ≈ 12,000, S3 21,000, Stryde 14,000. Layout order: <b>Geo2X, then S3, then Stryde</b>. A rented Stryde is swapped before <b>28 days</b> in the ground. A reserve of <b>750 sensors</b> stays at the base.</p>` },
+    { id: "nod-2", title: "Layout", min: 6, html: `
+      <h4>The team</h4>
+      <p>4 roles: <b>team leader / surveyor</b>, <b>driver</b>, <b>hole digger / planter</b>, <b>carrier / initialiser</b>. At most <b>240 nodes per team per day</b>. In open ground, staking, layout and measuring the final position happen <b>at the same time</b>. In forest, nodes go on pre-staked points.</p>
+      <h4>Team equipment</h4>
+      <p>1 EMLID RS4 GPS, 3 radios, crowbar and spikes, flags and blue spray, warning signs (2 × 60 km/h and 2 × roadworks), drill, cable ties, flyers, first-aid kit, logbook and MEDEVAC sheet.</p>
+      <h4>At every node</h4>
       <ul>
-        <li><b>Switch-on and sensor-to-station assignment</b> with the scanner (alerts prevent one sensor on two stations, or two sensors on one station).</li>
-        <li>Away from noise sources: <b>pylons, fences</b>…</li>
-        <li>Push it in bare whenever possible; everything is done to <b>avoid spikes</b>.</li>
+        <li><b>Scan every node</b>: 1 node = 1 station (the scanner blocks one node on two stations or two nodes on one station).</li>
+        <li>Node <b>perfectly vertical</b> and <b>perfectly coupled</b>: pushed in bare whenever possible, spike on hard ground.</li>
+        <li><b>Discreet</b>: it must not catch the eye.</li>
+        <li>Away from noise sources (<b>pylons, fences</b>…) and from places where <b>mowers and farm machines</b> pass.</li>
+        <li>Along roads: <b>as far as possible from the road edge</b> while staying on public land, because of the <b>snowplough</b>.</li>
+        <li>One flag every 5 points. No spray on paving stones or granite kerbs.</li>
       </ul>
+      <div class="figs row compact">
+        <figure class="fig"><img src="img/lc_barre_1.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_3.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_4.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_7.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
+      </div>
+      <h4>Moving a point</h4>
+      <p>A point can be moved up to <b>5 m inline</b> and <b>10 m crossline</b>. Beyond that, <b>announce it to the team leader in the group</b> before planting.</p>
+      <h4>In town</h4>
+      <ul>
+        <li>The node is <b>hidden</b> and <b>attached with a cable tie</b>.</li>
+        <li>The surveyor <b>moves the point</b> to allow planting without a spike, a hidden spot and/or an attachment point.</li>
+      </ul>
+      <div class="figs row compact">
+        <figure class="fig"><img src="img/lc_spike_2.jpg" alt="" loading="lazy"><figcaption>In town: node planted on a spike.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_spike_5.jpg" alt="" loading="lazy"><figcaption>In town: node planted on a spike.</figcaption></figure>
+      </div>
       <h4>Deployment order</h4>
       <ol>
         <li>Geophones <b>in forest</b>;</li>
-        <li>along roads / tracks and in cleared fields;</li>
+        <li>along roads / tracks and in released fields;</li>
         <li>in fields with upcoming farm work;</li>
         <li>in <b>built-up areas as late as possible</b>.</li>
       </ol>
-      <p>Farm work (harrowing, spreading, hedges) requires coordination: the <b>online permitter</b> makes the appointments and handles gates and landowner requests.</p>
-      <p class="muted">Planned pace: ≈ 1,200 sensors per day in December (5 crews), ≈ 1,680 per day in January (7 crews).</p>` },
+      <p>Farm work (harrowing, spreading, hedges) requires coordination: the <b>online permitter</b> books appointments, handles gates and landowner requests.</p>
+      <p class="muted">Planned rate: ≈ 1,200 sensors/day in December (5 teams), ≈ 1,680/day in January (7 teams).</p>` },
     { id: "nod-3", title: "Pickup, terrain and safety", min: 4, html: `
       <ul>
-        <li>Pickup is done by <b>the layout crew</b>. Only pick up released sensors (every shot within 5 km done): follow the schedule.</li>
+        <li>Pickup is done by <b>the layout team</b>. Only pick up released sensors (all shots within 5 km done): follow the schedule.</li>
         <li>Every sensor picked up is <b>downloaded before being redeployed</b>. Any missing sensor is detected and searched for (DGPS, metal detector).</li>
-        <li>Slopes of 30-35°: experienced staff, hand-line rope and helmet. <b>Above 35°: no crossing</b>.</li>
-        <li>Layout along roads: signage (upstream / downstream signs, 60 km/h outside built-up areas), reflective trousers and vest.</li>
+        <li>Slopes: above 30° only if you feel comfortable. <b>Above 35°: forbidden</b>.</li>
+        <li>Layout along roads: signage (signs ahead / behind, 60 km/h outside built-up areas), reflective trousers and vest.</li>
+        <li>Back at base at <b>17:00</b>; GPS files (named <b>GPS_XY_YYYYMMDD</b>) and deployment reports sent from the field.</li>
       </ul>
       <h4>PPE</h4>
-      <p>High walking boots, long trousers and sleeves, reflective vest, <b>work gloves</b>. At the depot (loading, handling): <b>safety boots</b>.</p>` }
+      <p>High-top hiking boots, long trousers and sleeves, reflective vest, <b>work gloves</b>. At the depot (loading, handling): <b>safety shoes</b>.</p>` }
   ],
   quiz: [
-    { q: "Best way to plant a node?", a: ["Pushed bare into the ground", "On a glued base plate", "Laid flat on the ground", "Hung on a fence"], c: 0, why: "Bare = best coupling; the base plate is to be avoided." },
-    { q: "Make-up of a layout crew?", a: ["Driver, Stryde specialist, surveyor, helper", "2 drivers and 2 helpers", "A surveyor alone", "Vibpusher and 3 helpers"], c: 0, why: "4 people." },
+    { q: "Best way to plant a node?", a: ["Pushed in bare", "On a glued base plate", "Laid flat on the ground", "Hung on a fence"], c: 0, why: "Bare = best coupling. No base plates on this project." },
+    { q: "A node with its underside painted yellow is:", a: ["A V6, for open fields or spikes", "A V7, to be half-buried", "A faulty node", "A reserve node"], c: 0, why: "V6 = yellow, less accurate GPS; V7 = blue, better GPS, semi-buried." },
+    { q: "Can V6 and V7 nodes go in the same rack?", a: ["No, never", "Yes, if the rack is full", "Yes, in town", "Only at pickup"], c: 0, why: "1 V6 log and 1 V7 log, never mixed." },
+    { q: "How far can you move a point without telling anyone?", a: ["5 m inline and 10 m crossline", "20 m in any direction", "1 m only", "As far as needed"], c: 0, why: "Beyond that, announce it to the team leader in the group." },
+    { q: "Along a road, where do you plant the node?", a: ["As far as possible from the edge, on public land", "Right at the edge of the tarmac", "In the neighbour's field", "On the white line"], c: 0, why: "Because of the snowplough, while staying on public land." },
+    { q: "In town, the node is:", a: ["Hidden and attached with a cable tie", "Clearly visible with a flag", "Placed on the pavement", "Glued on a base plate"], c: 0, why: "The surveyor moves the point to find a hidden spot and an attachment point." },
+    { q: "Maximum number of nodes per team per day?", a: ["240", "100", "500", "1,200"], c: 0, why: "240 per team." },
+    { q: "Why keep the node away from a fence or pylon?", a: ["They are noise sources", "For the battery", "For the GPS", "It isn't necessary"], c: 0, why: "Secondary noise on the data." },
     { q: "Which areas are laid out last?", a: ["Built-up areas", "Forests", "Open fields", "Roadsides"], c: 0, why: "As late as possible to limit theft." },
-    { q: "Why keep the node away from a fence or a pylon?", a: ["They are noise sources", "For the battery", "For the GPS", "It is not necessary"], c: 0, why: "Secondary noise on the data." },
-    { q: "Layout order of the sensor fleets?", a: ["Geo2X, then S3, then Stryde", "Stryde, then S3, then Geo2X", "At random", "S3 first"], c: 0, why: "Rented Stryde last (28-day limit)." },
-    { q: "What prevents assigning a sensor to two stations?", a: ["Scanner alerts", "The surveyor", "QC the next day", "Nothing"], c: 0, why: "Alerts set up on the assignment device." },
-    { q: "Battery life of a Stryde?", a: ["About 28 days", "3 days", "6 months", "12 hours"], c: 0, why: "28 days of continuous recording, hence the exchanges (harvest)." },
-    { q: "At the depot, which footwear?", a: ["Safety boots", "Walking boots", "Trainers", "Rubber boots"], c: 0, why: "Handling = safety boots." }
+    { q: "A 38° slope:", a: ["Forbidden, do not cross", "Allowed uphill", "Only in pairs", "No limit"], c: 0, why: "Above 30° only if comfortable, above 35° forbidden." },
+    { q: "At the depot, which shoes?", a: ["Safety shoes", "Hiking boots", "Trainers", "Rubber boots"], c: 0, why: "Handling = safety shoes." }
   ]
 };
 
@@ -664,7 +701,7 @@ APP.MODULES.hse = {
       <table class="tbl small">
         <tr><th>Department</th><th>Watch for</th></tr>
         <tr><td>Survey</td><td>Lone working in forest, hunting, logging, slopes, roadside signage, leaving before dark.</td></tr>
-        <tr><td>Nodes</td><td>Slopes of 30-35° (rope, helmet), &gt; 35° forbidden, roadside, handling at the depot (safety boots).</td></tr>
+        <tr><td>Nodes</td><td>Slopes &gt; 30° only if comfortable, &gt; 35° forbidden, roadside, handling at the depot (safety boots).</td></tr>
         <tr><td>Vibro</td><td>Distances to the vibrators, reversing, VSS 40.886 mobile work site, night / cold / fog, refuelling (trained staff).</td></tr>
         <tr><td>Everyone</td><td>Driving (ice, tiredness after a night shift), e-scooter (helmet + vest), third parties near the machines.</td></tr>
       </table>` }
@@ -696,7 +733,7 @@ APP.MODULES.logistique = {
         <tr><td>Survey</td><td>Surveyors and assistants</td><td>as needed</td></tr>
       </table>
       <h4>Consumables to track</h4>
-      <p>Blue / red flags and sprays, lollipop markers (parcels with animals), stakes, tape; spikes and base plates; signage (warning triangles, paddles, light wands); PPE provided; fuel (approved tank).</p>
+      <p>Blue / red flags and sprays, lollipop markers (parcels with animals), stakes, tape; spikes; signage (warning triangles, paddles, light wands); PPE provided; fuel (approved tank).</p>
       <p>Demobilisation of the base and equipment until <b>20/03</b>.</p>` }
   ],
   quiz: [

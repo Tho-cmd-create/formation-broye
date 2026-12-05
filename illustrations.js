@@ -40,6 +40,7 @@ APP.ILLUS = [
   { l: "topo-5", at: "start", figs: [{ src: "img/markiv.jpg", cap: "Le Mark IV : 2,44 m de large, 3,34 m au mât, 8 m de long." }] },
   { l: "topo-6", at: "start", figs: [{ src: "docs/regles_topo_p2.png", cap: "La fiche « Les règles du terrain », page 2 : accès vibro et sécurité." }] },
   { l: "nod-1", at: "<h4>Trois façons de le fixer</h4>", row: true, figs: [{ src: "img/stryde.jpg", cap: "Un node Stryde posé dans l'herbe : petit, orange, avec son autocollant d'information." }, { src: "img/stryde_specs.jpg", cap: "Fiche technique du node (taille réelle à droite)." }] },
+  { l: "ppv-3", at: "</ol>", row: true, figs: [{ src: "img/ppv_batiment.jpg", cap: "Contre le bâtiment : l'endroit idéal pour faire la mesure." }, { src: "img/ppv_route.jpg", cap: "Mesure contre le bâtiment impossible : on se met à distance équivalente, sur la route ou sur le trottoir." }] },
   { l: "vib-1", at: "<h4>Une flotte = 7 personnes</h4>", row: true, figs: [{ src: "img/markiv.jpg", cap: "Mark IV en position de vibration : la plaque est descendue au sol." }, { src: "img/markiv_fiche.jpg", cap: "Fiche du constructeur (IVI)." }] },
   { l: "vib-2", at: "<h4>Séparation entre flottes</h4>", figs: [{ src: "img/sweeps.jpg", cap: "Les deux sweeps : production BB 8001 (5→85 Hz en 36 s, vert) et basse fréquence LF 8003 (15 s, orange)." }] },
   { l: "ppv-1", at: "<h4>La norme VSS 40 312</h4>", figs: [{ src: "img/vms.jpg", cap: "L'appareil de mesure GSI VMS (3 axes)." }] },
@@ -77,7 +78,7 @@ APP.QUIZ_IMG = {
   ],
   nodes: [
     { img: "img/stryde.jpg", q: "Qu'est-ce que cet objet ?", a: ["Un node Stryde (capteur sismique)", "Une balise GPS de chantier", "Un appareil PPV", "Un piquet de topographe"], c: 0, why: "150 g, 1 composante, ≈ 28 jours de batterie." },
-    { img: "img/stryde.jpg", q: "Ce node doit-il rester posé sur le sol comme ça s'il peut être enfoncé ?", a: ["Non, on l'enfonce à nu pour un bon couplage", "Oui, posé à plat suffit", "Oui, c'est mieux pour le GPS", "Non, il faut le mettre sur embase"], c: 0, why: "Enfoncé à nu = meilleure solution ; l'embase est à éviter." }
+    { img: "img/stryde.jpg", q: "Ce node doit-il rester posé sur le sol comme ça s'il peut être enfoncé ?", a: ["Non, on l'enfonce à nu pour un bon couplage", "Oui, posé à plat suffit", "Oui, c'est mieux pour le GPS", "Non, il faut le coucher dans l'herbe"], c: 0, why: "Enfoncé à nu = meilleure solution. Pas d'embase sur ce projet." }
   ],
   vibro: [
     { img: "img/markiv.jpg", q: "En mode normal, combien de ces vibrateurs forment une flotte ?", a: ["2", "1", "3", "6"], c: 0, why: "3 flottes de 2 ; en BF, 2 flottes de 3." },

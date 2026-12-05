@@ -9,16 +9,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="styles.css?v=16" />
   <link rel="icon" href="logo.svg" />
 </head>
 <body>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
     (function () {
-      var v = "15", l = localStorage.getItem("brf_lang") === "en" ? "en" : "fr", x = l === "en" ? "_en" : "";
+      var v = "16", l = localStorage.getItem("brf_lang") === "en" ? "en" : "fr", x = l === "en" ? "_en" : "";
       window.APP = { LANG: l };
-      ["suivi.js", "data" + x + ".js", "modules_commun" + x + ".js", "modules_metier" + x + ".js", "modules_hse" + x + ".js", "illustrations" + x + ".js",
+      ["suivi.js", "data" + x + ".js", "modules_commun" + x + ".js", "modules_metier" + x + ".js", "modules_hse" + x + ".js", "illustrations" + x + ".js", "essentiel" + x + ".js",
        "i18n.js", "geo.js", "geo2.js", "points.js", "app.js"].forEach(function (f) {
         document.write('<script src="' + f + '?v=' + v + '"><\/script>');
       });

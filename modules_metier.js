@@ -122,32 +122,65 @@ APP.MODULES.topo = {
 /* ---------------- NODES / LINE CREW ---------------- */
 APP.MODULES.nodes = {
   title: "Pose & ramassage des nodes", icon: "node", color: "#2f8f83",
-  intro: "Le capteur Stryde, comment le poser, l'assigner et le ramasser sans perdre de données.",
+  intro: "Les nodes, comment les poser, les assigner et les ramasser sans perdre de données.",
   lessons: [
-    { id: "nod-1", title: "Le capteur Stryde", min: 4, html: `
+    { id: "nod-1", title: "Les nodes", min: 5, html: `
       <ul>
         <li>Capteur <b>1 composante (verticale)</b>, 41 × 129 mm, <b>150 g</b>.</li>
         <li>Enregistrement <b>24 h/24</b>, échantillonnage 2 ms, gain 16 dB ; batterie ≈ <b>28 jours</b>.</li>
         <li>Démarrage programmé de l'enregistrement : <b>17/01/2027 à 18h</b>.</li>
       </ul>
+      <h4>V6 ou V7 : ne pas les confondre</h4>
+      <table class="tbl small">
+        <tr><th></th><th>Node V6</th><th>Node V7</th></tr>
+        <tr><td>Repère</td><td>dessous peint en <b>jaune</b></td><td>dessous peint en <b>bleu</b></td></tr>
+        <tr><td>GPS</td><td>plus ancien, moins performant</td><td>meilleur GPS</td></tr>
+        <tr><td>Où le poser</td><td><b>en champ ouvert</b> ou <b>sur spike</b></td><td>là où il faut l'<b>enterrer à moitié</b> (semi-enterré)</td></tr>
+      </table>
+      <ul>
+        <li><b>Ne jamais mélanger V6 et V7 dans un même rack</b> : 1 log V6 et 1 log V7.</li>
+        <li><b>Ne jamais faire glisser les racks</b> les uns sur les autres.</li>
+      </ul>
       <h4>Trois façons de le fixer</h4>
       <ol>
         <li><b>Enfoncé à nu</b> : la meilleure solution, à privilégier partout où c'est possible.</li>
-        <li><b>Avec une tige en acier (spike)</b> : terrain dur, zone urbaine où le perçage est permis.</li>
-        <li><b>Sur embase</b> : seulement là où on ne peut pas percer, à éviter.</li>
+        <li><b>Enterré ou semi-enterré à la barre à mine</b> : on fait le trou, on pose le node bien vertical, on referme et on tasse.</li>
+        <li><b>Sur spike</b> (tige en acier) : sol dur, et en ville là où le perçage est permis.</li>
       </ol>
-      <p>L'objectif reste toujours le <b>meilleur couplage avec le sol</b>, dans le respect du permittage.</p>
+      <p><b>Pas d'embase sur ce projet.</b> L'objectif reste toujours le <b>meilleur couplage avec le sol</b>, dans le respect du permittage.</p>
       <h4>Le parc</h4>
       <p>47 000 capteurs : Geo2X ≈ 12 000, S3 21 000, Stryde 14 000. Ordre de pose : <b>Geo2X, puis S3, puis Stryde</b>. Un Stryde loué est échangé avant <b>28 jours</b> au sol. Une réserve de <b>750 capteurs</b> reste en base.</p>` },
-    { id: "nod-2", title: "La pose", min: 5, html: `
+    { id: "nod-2", title: "La pose", min: 6, html: `
       <h4>L'équipe</h4>
-      <p>4 personnes : <b>1 chauffeur, 1 spécialiste Stryde, 1 topographe, 1 aide</b>. À découvert, implantation, pose et mesure de la position finale se font <b>en même temps</b>. En forêt, on pose sur les points pré-implantés.</p>
-      <h4>À chaque capteur</h4>
+      <p>4 rôles : <b>chef d'équipe / topographe</b>, <b>chauffeur</b>, <b>troueur / planteur</b>, <b>porteur / initialiseur</b>. Au plus <b>240 poses par équipe et par jour</b>. À découvert, implantation, pose et mesure de la position finale se font <b>en même temps</b>. En forêt, on pose sur les points pré-implantés.</p>
+      <h4>Le matériel de l'équipe</h4>
+      <p>1 GPS EMLID RS4, 3 radios, barre à mine et spikes, flags et spray bleu, triopans (2 × 60 km/h et 2 × travaux), perceuse, colsons, flyers, trousse de secours, logbook et fiche MEDEVAC.</p>
+      <h4>À chaque node</h4>
       <ul>
-        <li><b>Allumage et assignation capteur-station</b> au scanner (des alertes empêchent un capteur sur deux stations, ou deux capteurs sur une station).</li>
-        <li>Loin des sources de bruit : <b>pylônes, clôtures</b>…</li>
-        <li>Enfoncer à nu dès que possible ; tout est fait pour <b>éviter les spikes</b>.</li>
+        <li><b>Scanner chaque node</b> : 1 node = 1 station (le scanner bloque un node sur deux stations ou deux nodes sur une station).</li>
+        <li>Node <b>bien vertical</b> et <b>parfaitement couplé</b> au sol : enfoncé à nu dès que possible, spike sur sol dur.</li>
+        <li><b>Discret</b> : il ne doit pas attirer l'œil.</li>
+        <li>Loin des sources de bruit (<b>pylônes, clôtures</b>…) et des endroits où passent <b>tondeuses et engins agricoles</b>.</li>
+        <li>Le long des routes : <b>le plus loin possible du bord de la route</b> tout en restant sur le domaine public, à cause du <b>chasse-neige</b>.</li>
+        <li>Un flag tous les 5 points. Pas de spray sur les pavés ni sur les bordures en granite.</li>
       </ul>
+      <div class="figs row compact">
+        <figure class="fig"><img src="img/lc_barre_1.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_3.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_4.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_barre_7.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
+      </div>
+      <h4>Déplacer un point</h4>
+      <p>On peut décaler un point jusqu'à <b>5 m en inline</b> et <b>10 m en crossline</b>. Au-delà, on l'<b>annonce au chef sur le groupe</b> avant de poser.</p>
+      <h4>En ville</h4>
+      <ul>
+        <li>Le node est <b>caché</b> et <b>attaché avec un colson</b>.</li>
+        <li>Le topographe <b>déplace le point</b> pour favoriser une pose sans spike, un endroit caché et/ou un point d'attache.</li>
+      </ul>
+      <div class="figs row compact">
+        <figure class="fig"><img src="img/lc_spike_2.jpg" alt="" loading="lazy"><figcaption>En ville : node planté sur spike.</figcaption></figure>
+        <figure class="fig"><img src="img/lc_spike_5.jpg" alt="" loading="lazy"><figcaption>En ville : node planté sur spike.</figcaption></figure>
+      </div>
       <h4>Ordre de déploiement</h4>
       <ol>
         <li>Les géophones <b>en forêt</b> ;</li>
@@ -161,20 +194,24 @@ APP.MODULES.nodes = {
       <ul>
         <li>Le ramassage est fait par <b>l'équipe de pose</b>. Ramasser seulement les capteurs libérés (tous les tirs à moins de 5 km faits) : suivre le planning.</li>
         <li>Chaque capteur ramassé est <b>téléchargé avant d'être redéployé</b>. Tout capteur manquant est détecté et recherché (DGPS, détecteur de métal).</li>
-        <li>Pentes de 30-35° : personnel expérimenté, corde en main courante et casque. <b>Au-delà de 35° : pas de traversée</b>.</li>
+        <li>Pentes : au-delà de 30°, seulement si l'on est à l'aise. <b>Au-delà de 35° : interdit</b>.</li>
         <li>Pose le long des routes : signalisation (panneaux amont / aval, 60 km/h hors localité), pantalon et gilet réfléchissants.</li>
+        <li>Retour à la base à <b>17h00</b> ; fichiers GPS (nommage <b>GPS_XY_AAAAMMJJ</b>) et rapports de déploiement envoyés depuis le terrain.</li>
       </ul>
       <h4>EPI</h4>
       <p>Chaussures de marche montantes, pantalon et manches longues, gilet réfléchissant, <b>gants de travail</b>. Au dépôt (chargement, manutention) : <b>chaussures de sécurité</b>.</p>` }
   ],
   quiz: [
-    { q: "Meilleure façon de fixer un node ?", a: ["Enfoncé à nu dans le sol", "Sur embase collée", "Posé à plat sur le sol", "Accroché à une clôture"], c: 0, why: "À nu = meilleur couplage ; l'embase est à éviter." },
-    { q: "Composition d'une équipe de pose ?", a: ["Chauffeur, spécialiste Stryde, topographe, aide", "2 chauffeurs et 2 aides", "Un topographe seul", "Vibpusher et 3 aides"], c: 0, why: "4 personnes." },
-    { q: "Quelles zones sont posées en dernier ?", a: ["Les zones habitées", "Les forêts", "Les champs libres", "Les bords de route"], c: 0, why: "Le plus tard possible pour limiter les vols." },
+    { q: "Meilleure façon de fixer un node ?", a: ["Enfoncé à nu dans le sol", "Sur embase collée", "Posé à plat sur le sol", "Accroché à une clôture"], c: 0, why: "À nu = meilleur couplage. Pas d'embase sur ce projet." },
+    { q: "Un node au dessous peint en jaune, c'est :", a: ["Un V6, pour champ ouvert ou spike", "Un V7, à semi-enterrer", "Un node défectueux", "Un node de réserve"], c: 0, why: "V6 = jaune, GPS moins performant ; V7 = bleu, meilleur GPS, semi-enterré." },
+    { q: "Peut-on mettre des V6 et des V7 dans le même rack ?", a: ["Non, jamais", "Oui, si le rack est plein", "Oui, en ville", "Seulement au ramassage"], c: 0, why: "1 log V6 et 1 log V7, jamais mélangés." },
+    { q: "Jusqu'où peut-on décaler un point sans prévenir ?", a: ["5 m inline et 10 m crossline", "20 m dans toutes les directions", "1 m seulement", "Autant que nécessaire"], c: 0, why: "Au-delà, on l'annonce au chef sur le groupe." },
+    { q: "Le long d'une route, où poser le node ?", a: ["Le plus loin possible du bord, sur le domaine public", "Au ras de la chaussée", "Dans le champ du voisin", "Sur la bande blanche"], c: 0, why: "À cause du chasse-neige, tout en restant sur le domaine public." },
+    { q: "En ville, le node est :", a: ["Caché et attaché avec un colson", "Bien visible avec un flag", "Posé sur le trottoir", "Collé sur une embase"], c: 0, why: "Le topographe déplace le point pour trouver un endroit caché et un point d'attache." },
+    { q: "Combien de poses au maximum par équipe et par jour ?", a: ["240", "100", "500", "1 200"], c: 0, why: "240 poses par équipe." },
     { q: "Pourquoi éloigner le node d'une clôture ou d'un pylône ?", a: ["Ce sont des sources de bruit", "Pour la batterie", "Pour le GPS", "Ce n'est pas nécessaire"], c: 0, why: "Bruit secondaire sur les données." },
-    { q: "Ordre de pose des parcs ?", a: ["Geo2X, puis S3, puis Stryde", "Stryde, puis S3, puis Geo2X", "Au hasard", "S3 en premier"], c: 0, why: "Les Stryde loués en dernier (limite de 28 jours)." },
-    { q: "Qu'est-ce qui empêche d'assigner un capteur à deux stations ?", a: ["Des alertes du scanner", "Le topographe", "Le QC le lendemain", "Rien"], c: 0, why: "Alertes configurées sur l'instrument d'assignation." },
-    { q: "Autonomie de batterie d'un Stryde ?", a: ["Environ 28 jours", "3 jours", "6 mois", "12 heures"], c: 0, why: "28 jours en continu, d'où les échanges (harvest)." },
+    { q: "Quelles zones sont posées en dernier ?", a: ["Les zones habitées", "Les forêts", "Les champs libres", "Les bords de route"], c: 0, why: "Le plus tard possible pour limiter les vols." },
+    { q: "Une pente de 38° :", a: ["Interdit, on ne traverse pas", "Autorisé en montée", "Seulement à deux", "Pas de limite"], c: 0, why: "Au-delà de 30° seulement si l'on est à l'aise, au-delà de 35° interdit." },
     { q: "Au dépôt, quel type de chaussures ?", a: ["Chaussures de sécurité", "Chaussures de marche", "Baskets", "Bottes en caoutchouc"], c: 0, why: "Manutention = chaussures de sécurité." }
   ]
 };
@@ -663,7 +700,7 @@ APP.MODULES.hse = {
       <table class="tbl small">
         <tr><th>Département</th><th>À surveiller</th></tr>
         <tr><td>Topographie</td><td>Travail seul en forêt, chasse, bûcheronnage, pentes, signalisation en bord de route, sortie avant la nuit.</td></tr>
-        <tr><td>Nodes</td><td>Pentes 30-35° (corde, casque), &gt; 35° interdit, bord de route, manutention au dépôt (chaussures de sécurité).</td></tr>
+        <tr><td>Nodes</td><td>Pentes &gt; 30° seulement si l'on est à l'aise, &gt; 35° interdit, bord de route, manutention au dépôt (chaussures de sécurité).</td></tr>
         <tr><td>Vibro</td><td>Distances aux vibrateurs, marches arrière, chantier mobile VSS 40.886, nuit / froid / brouillard, ravitaillement (personnel formé).</td></tr>
         <tr><td>Tous</td><td>Conduite (verglas, fatigue après la nuit), trottinette (casque + gilet), tiers près des machines.</td></tr>
       </table>` }
@@ -695,7 +732,7 @@ APP.MODULES.logistique = {
         <tr><td>Topographie</td><td>Topographes et assistants</td><td>selon besoin</td></tr>
       </table>
       <h4>Consommables à suivre</h4>
-      <p>Flags et sprays bleus / rouges, sucettes (parcelles avec animaux), jalons, rubalise ; spikes et embases ; signalisation (triopans, palettes, bâtons lumineux) ; EPI fournis ; carburant (citerne homologuée).</p>
+      <p>Flags et sprays bleus / rouges, sucettes (parcelles avec animaux), jalons, rubalise ; spikes ; signalisation (triopans, palettes, bâtons lumineux) ; EPI fournis ; carburant (citerne homologuée).</p>
       <p>Démobilisation de la base et du matériel jusqu'au <b>20/03</b>.</p>` }
   ],
   quiz: [
