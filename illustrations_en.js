@@ -61,7 +61,7 @@ APP.QUIZ_IMG = {
     { img: "img/essais_2d.jpg", q: "What does this image show?", a: ["A seismic section: the image of the subsurface obtained after processing", "The fleet schedule", "A GPS survey", "The noise recorded by a node"], c: 0, why: "It is the result of the 2D tests: each line is a geological layer." }
   ],
   planning: [
-    { img: "img/pob.jpg", q: "According to this headcount chart, when is the project busiest?", a: ["During production, from mid-January to early March", "In November", "In December", "After 20 March"], c: 0, why: "≈ 105 people: about 70 by day (blue) and 35 by night (red)." }
+    { img: "img/pob.jpg", q: "According to this headcount chart, when is the project busiest?", a: ["During production, from mid-January to early March", "In November", "In December", "After 17 March"], c: 0, why: "≈ 105 people: about 70 by day (blue) and 35 by night (red)." }
   ],
   securite: [
     { img: "img/gilet_dos.jpg", q: "This high-visibility clothing…", a: ["is provided by the project", "must be bought by each person", "is only worn at night", "is optional in forest"], c: 0, why: "High visibility, gloves, hearing protection and head torches are provided; boots are not." },
@@ -77,6 +77,9 @@ APP.QUIZ_IMG = {
     { img: "svg:gabarit", q: "A branch enters the clearance gauge (red circle) on the access track to a source. What do you do?", a: ["I stake it and send a PRUNING message", "I skip the point", "I cut the branch myself", "I do not stake it and say nothing"], c: 0, why: "Passable after pruning: stake + pruning message with photo." }
   ],
   nodes: [
+    { img: "img/pose_ko_envers.jpg", q: "Is this node planted correctly?", a: ["No: it is upside down", "Yes, it is inside the target", "Yes, the orange is easier to see", "No, it needs a base plate"], c: 0, why: "Inside the target is not enough: an upside-down node records nothing useful. Plant it again." },
+    { img: "img/pose_ko_tilt.jpg", q: "Is this node planted correctly?", a: ["No: it is tilted", "Yes, it is inside the target", "Yes, it is pushed in far enough", "No, it is pushed in too far"], c: 0, why: "The node must be perfectly vertical and well coupled to the ground." },
+    { img: "img/pose_ok_cible.jpg", q: "Is this node planted correctly?", a: ["Yes: vertical, pushed in, inside the target", "No: it is too visible", "No: every point needs a flag", "No: it should lie flat"], c: 0, why: "Vertical, well coupled, discreet and inside the spray circle." },
     { img: "img/stryde.jpg", q: "What is this object?", a: ["A Stryde node (seismic sensor)", "A site GPS beacon", "A PPV device", "A survey stake"], c: 0, why: "150 g, single component, ≈ 28 days of battery." },
     { img: "img/stryde.jpg", q: "Should this node stay sitting on the ground like this if it can be pushed in?", a: ["No, push it in bare for good coupling", "Yes, laid flat is enough", "Yes, it is better for the GPS", "No, lay it in the grass"], c: 0, why: "Pushed in bare = best solution. No base plates on this project." }
   ],

@@ -193,7 +193,14 @@ APP.MODULES = APP.MODULES || {};
           <li><b>FEDRO (OFROU)</b>: no VP within 10 m of motorway structures. <b>SBB (CFF)</b>: specific instructions near the tracks.</li>
           <li><b>Payerne airfield</b> and the <b>Grande Cariçaie</b>: access with a <b>named authorisation</b> only.</li>
           <li>Always respect permitting: <b>NO GO zones, refusals, access instructions</b>. If in doubt, do not go in, and call.</li>
-        </ul>` },
+        </ul>
+        <h4>Amphibians and biodiversity</h4>
+        <p>Amphibian breeding sites and S1 groundwater protection zones, provided by the biologists of <b>Ecoscan</b>, are <b>already removed from the shooting plan</b>: no point is vibrated inside a site or within <b>50 m</b> of it (80 points removed). Towards the end of production, on the first mild and damp nights, amphibians move to their breeding sites: you may meet them on roads and tracks.</p>
+        <div class="figs"><figure class="fig"><img src="img/bio_zoom50m.jpg" alt="" loading="lazy"><figcaption>Real example from the plan: amphibian site (green), 50 m zone (dashed). Orange crosses = removed points, grey dots = kept points.</figcaption></figure></div>
+        <div class="callout"><b>Two instructions for all crews</b><br>1. Animal <b>on the road</b>: wearing gloves, help it across the road. <b>Off the road</b> (track, ditch): do not touch it.<br>2. Take a <b>photo</b> and send it <b>with the location</b> to the night chief (by day, to your team leader), who passes it on to the biologists.</div>
+        <p>You are not asked to recognise the species: the biologists identify it from the photo. The most common ones in the area: common frog, common toad, alpine newt, green frogs, natterjack toad, palmate newt, yellow-bellied toad.</p>
+        <div class="figs row compact"><figure class="fig"><img src="img/bio_crapauds.jpg" alt="" loading="lazy"><figcaption>Pair of toads on the road.</figcaption></figure><figure class="fig"><img src="img/bio_grenouille.jpg" alt="" loading="lazy"><figcaption>Frog on a gravel track.</figcaption></figure><figure class="fig"><img src="img/bio_fosse.jpg" alt="" loading="lazy"><figcaption>Toad in a flooded ditch: do not touch it.</figcaption></figure><figure class="fig"><img src="img/bio_triton.jpg" alt="" loading="lazy"><figcaption>Newt on the tarmac.</figcaption></figure><figure class="fig"><img src="img/bio_orvet.jpg" alt="" loading="lazy"><figcaption>Slow worm at the forest edge.</figcaption></figure></div>
+        <p class="small muted">Photos taken at night by the crews of another GTGI project.</p>` },
 
       { id: "sec-9", title: "Report: observations and incidents", min: 3, html: `
         <p>Everyone is encouraged to report what they observe, <b>negative or positive</b>: improvement, anomaly, near miss, accident.</p>
@@ -206,6 +213,9 @@ APP.MODULES = APP.MODULES || {};
         ${one(fig("img/hse_carte_obs.jpg", "Continuous improvement card (in French): type of observation, phase, sector concerned, then description of the event."))}` }
     ],
     quiz: [
+      { q: "At night, a toad is in the middle of the road:", a: ["Wearing gloves, I help it across, then photo and location to the night chief", "I leave it, it is not my job", "I take it back to the base", "I grab it bare-handed and put it in the ditch"], c: 0, why: "On the road: help it across wearing gloves. Then photo + location to the night chief." },
+      { q: "A newt in a ditch beside the track:", a: ["I do not touch it: photo and location to the chief", "I move it into the field", "I catch it to identify the species", "I do nothing and tell no one"], c: 0, why: "Off the road, do not touch. The biologists identify it from the photo." },
+      { q: "A source point falls 30 m from an amphibian breeding site:", a: ["It no longer exists: points within 50 m are removed from the plan", "It is vibrated at reduced force", "It is vibrated only by day", "It is vibrated if no animal is seen"], c: 0, why: "No point inside a site or within 50 m: 80 points removed before production." },
       { q: "What is the project's major risk according to the HSSE plan?", a: ["Working on and next to roads open to traffic", "Vibrations in buildings", "The cold", "Losing equipment"], c: 0, why: "Traffic cannot be stopped: signage, class 3 high visibility and extra staff." },
       { q: "A task seems dangerous to you. What do you do?", a: ["I stop it: I have the right to at any time, then we look at it with the managers", "I finish it quickly", "I do it if my colleague agrees", "I wait until the end of the week to mention it"], c: 0, why: "Stop-work right, stated in the HSSE plan." },
       { q: "You refuse an alcohol or drug test:", a: ["It counts as a positive test", "Nothing happens", "It is done again the next day", "It is allowed if you have not driven"], c: 0, why: "IN 230: refusal = positive." },
@@ -333,6 +343,8 @@ APP.MODULES = APP.MODULES || {};
         </ul>
         <h4>Vibpaths</h4>
         <p>Every night, the route map gives the points to shoot and the <b>safety information</b>: height and weight limits, turning points, difficult passages, gates and how to open them. Every evening HSE adds a <b>reminder list</b> (level crossings, busy roads, signage plans).</p>
+        <h4>Amphibians on the roads</h4>
+        <p>Towards the end of production, on mild and damp nights, toads, frogs and newts cross the roads. Animal <b>on the road</b>: wearing gloves, help it across. <b>Off the road</b>: do not touch it. In all cases: <b>photo + location to the night chief</b>, who passes it on to the biologists (see the Safety module).</p>
         ${one(fig("img/hse_vibpath.jpg", "Example vibpath (another project): every section and every instruction is georeferenced."))}` }
     ],
     quiz: [

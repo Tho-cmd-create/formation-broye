@@ -171,6 +171,9 @@ APP.MODULES.nodes = {
         <figure class="fig"><img src="img/lc_barre_4.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
         <figure class="fig"><img src="img/lc_barre_7.jpg" alt="" loading="lazy"><figcaption>Node buried with the crowbar.</figcaption></figure>
       </div>
+      <h4>Well planted or badly planted?</h4>
+      <p>The blue spray circle is the <b>target</b>. A well planted node is <b>vertical</b>, <b>the right way up</b>, pushed well in and <b>inside the target</b>. Tilted, upside down or outside the target: plant it again.</p>
+      <div class="figs row compact"><figure class="fig"><img src="img/pose_ok_cible.jpg" alt="" loading="lazy"><figcaption>Well planted, inside the target.</figcaption></figure><figure class="fig"><img src="img/pose_ok_horscible.jpg" alt="" loading="lazy"><figcaption>Well planted, but outside the target.</figcaption></figure><figure class="fig"><img src="img/pose_ko_tilt.jpg" alt="" loading="lazy"><figcaption>Badly planted: inside the target but tilted.</figcaption></figure><figure class="fig"><img src="img/pose_ko_envers.jpg" alt="" loading="lazy"><figcaption>Badly planted: inside the target but upside down.</figcaption></figure><figure class="fig"><img src="img/pose_ko_hors_tilt.jpg" alt="" loading="lazy"><figcaption>Badly planted: outside the target and lying flat.</figcaption></figure><figure class="fig"><img src="img/pose_ko_hors.jpg" alt="" loading="lazy"><figcaption>Badly planted: outside the target.</figcaption></figure></div>
       <h4>Moving a point</h4>
       <p>A point can be moved up to <b>5 m inline</b> and <b>10 m crossline</b>. Beyond that, <b>announce it to the team leader in the group</b> before planting.</p>
       <h4>In town</h4>
@@ -262,7 +265,7 @@ APP.MODULES.linecheck = {
         <li>Sensor to be moved <b>more than 2 m</b>: new position taken by GPS by a surveyor.</li>
         <li>A daily list of impacts directs the rounds towards the most affected areas.</li>
       </ul>
-      <p class="muted">8 people: 2 drivers + 6 line checkers, from 16.01 to 08.03.</p>` },
+      <p class="muted">8 people: 2 drivers + 6 line checkers, from 16.01 to 07.03.</p>` },
     { id: "lc-2", title: "Search & rescue", min: 3, html: `
       <ul>
         <li>During roll-along and pickup, the Stryde system and cross-checks flag <b>missing sensors</b>.</li>
@@ -672,7 +675,7 @@ APP.MODULES.lacustre = {
     { id: "lac-1", title: "Airgun and hydrophones", min: 3, html: `
       <ul>
         <li><b>Lake Morat</b>: 6,138 shots, 710 hydrophones — airgun from <b>18 to 25/01</b>.</li>
-        <li><b>Lake Neuchâtel</b>: 4,023 shots, 586 hydrophones — airgun from <b>08 to 12/02</b>.</li>
+        <li><b>Lake Neuchâtel</b>: 4,023 shots, 586 hydrophones — airgun from <b>08 to 13/02</b>.</li>
         <li>Shooting <b>by day</b>, about <b>1,000 shots per day</b>; line spacing 180 m, shot spacing 10 m. Hydrophones: line spacing 280 m, receiver spacing 60 m.</li>
         <li>Hydrophones are laid first in Morat (before 18/01), then <b>transferred</b> to Neuchâtel as they are released.</li>
         <li>Bases: <b>Vully-les-Lacs</b> (Morat) and <b>Estavayer-le-Lac</b> (Neuchâtel).</li>
@@ -734,11 +737,11 @@ APP.MODULES.logistique = {
       </table>
       <h4>Consumables to track</h4>
       <p>Blue / red flags and sprays, lollipop markers (parcels with animals), stakes, tape; spikes; signage (warning triangles, paddles, light wands); PPE provided; fuel (approved tank).</p>
-      <p>Demobilisation of the base and equipment until <b>20/03</b>.</p>` }
+      <p>Demobilisation of the base and equipment until <b>17/03</b>.</p>` }
   ],
   quiz: [
     { q: "Why house the night staff in the area?", a: ["To avoid long drives at the end of the night", "It is cheaper", "For permitting", "It is not planned"], c: 0, why: "Road safety after the night shift." },
     { q: "How many line crew vehicles?", a: ["10, one per crew", "3", "20", "1"], c: 0, why: "One per crew in production." },
-    { q: "Until when does demobilisation last?", a: ["20 March", "4 March", "31 December", "30 April"], c: 0, why: "End of demobilisation on 20/03." }
+    { q: "Until when does demobilisation last?", a: ["17 March", "3 March", "31 December", "30 April"], c: 0, why: "End of demobilisation on 17/03." }
   ]
 };

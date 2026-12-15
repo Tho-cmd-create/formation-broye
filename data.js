@@ -35,10 +35,10 @@ APP.PROJET = {
     { d: "2027-01-18", f: "2027-01-25", t: "Airgun sur le lac de Morat", c: "lac" },
     { d: "2027-01-26", t: "Nuit basse fréquence — zone Nord", c: "bf" },
     { d: "2027-01-31", t: "Nuit basse fréquence — zone Sud", c: "bf" },
-    { d: "2027-02-08", f: "2027-02-12", t: "Airgun sur le lac de Neuchâtel", c: "lac" },
-    { d: "2027-03-04", t: "Fin prévisionnelle des tirs vibro", c: "prod", star: true },
-    { d: "2027-03-06", t: "Fin prévisionnelle du ramassage des capteurs", c: "nodes" },
-    { d: "2027-03-20", t: "Fin de la démobilisation", c: "pause" },
+    { d: "2027-02-08", f: "2027-02-13", t: "Airgun sur le lac de Neuchâtel", c: "lac" },
+    { d: "2027-03-03", t: "Fin prévisionnelle des tirs vibro", c: "prod", star: true },
+    { d: "2027-03-05", t: "Fin prévisionnelle du ramassage des capteurs", c: "nodes" },
+    { d: "2027-03-17", t: "Fin de la démobilisation", c: "pause" },
     { d: "2027-03-31", t: "Livraison des données terrain", c: "audit" }
   ],
   lieux: [
@@ -68,54 +68,54 @@ APP.POSTES = [
   { id: "topo-assist", g: "topo", label: "Assistant topo / chauffeur", shift: "Jour", periode: "dès 02.11", effectif: "2",
     mission: "Conduire et appuyer les topographes : transport, marquage, consommables (flags, sprays, jalons), aide au déchargement des données.",
     modules: ["topo"] },
-  { id: "linecrew", g: "spread", label: "Line crew — pose & ramassage", shift: "Jour", periode: "07.12 → 06.03", effectif: "5 équipes en déc., 7 en janv., 10 en production",
+  { id: "linecrew", g: "spread", label: "Line crew — pose & ramassage", shift: "Jour", periode: "07.12 → 05.03", effectif: "5 équipes en déc., 7 en janv., 10 en production",
     mission: "Poser, allumer et assigner les nodes, puis les ramasser. Une équipe = chef d'équipe / topographe, chauffeur, troueur / planteur, porteur / initialiseur ; 240 poses max par jour.",
     modules: ["nodes"] },
-  { id: "relayout", g: "spread", label: "Crew pickup / relayout", shift: "Jour", periode: "18.01 → 04.03", effectif: "9 (3 équipes de 3)",
+  { id: "relayout", g: "spread", label: "Crew pickup / relayout", shift: "Jour", periode: "18.01 → 03.03", effectif: "9 (3 équipes de 3)",
     mission: "Échanger (harvest) les capteurs en cours d'acquisition avant la fin de leur batterie, selon le planning de rotation fourni 24 h à l'avance.",
     modules: ["nodes", "relayout"] },
-  { id: "linecheck", g: "spread", label: "Line checker", shift: "Jour", periode: "16.01 → 08.03", effectif: "8 (2 chauffeurs + 6)",
+  { id: "linecheck", g: "spread", label: "Line checker", shift: "Jour", periode: "16.01 → 07.03", effectif: "8 (2 chauffeurs + 6)",
     mission: "Contrôler la présence, le couplage et la batterie des capteurs posés, en priorité dans les zones exposées ; remplacer et documenter chaque impact.",
     modules: ["nodes", "linecheck"] },
-  { id: "sr", g: "spread", label: "Search & rescue", shift: "Jour", periode: "18.01 → 06.03", effectif: "2",
+  { id: "sr", g: "spread", label: "Search & rescue", shift: "Jour", periode: "18.01 → 05.03", effectif: "2",
     mission: "Retrouver les capteurs perdus ou introuvables pendant le roll-along et au ramassage (DGPS, détecteur de métal).",
     modules: ["nodes", "linecheck"] },
-  { id: "noise", g: "spread", label: "Noise monitoring", shift: "Nuit", periode: "18.01 → 04.03", effectif: "2 (1 chauffeur + 1 monitor)",
+  { id: "noise", g: "spread", label: "Noise monitoring", shift: "Nuit", periode: "18.01 → 03.03", effectif: "2 (1 chauffeur + 1 monitor)",
     mission: "Déployer, déplacer et entretenir les nodes de monitoring de bruit (transmission 4G/5G) et suivre le bruit ambiant pendant les tirs.",
     modules: ["noise", "vibro"] },
 
-  { id: "vib-driver", g: "vibro", label: "Chauffeur vibrateur", shift: "Nuit", periode: "18.01 → 04.03", effectif: "2 par flotte",
+  { id: "vib-driver", g: "vibro", label: "Chauffeur vibrateur", shift: "Nuit", periode: "18.01 → 03.03", effectif: "2 par flotte",
     mission: "Conduire le Mark IV sur le vibpath, vibrer au bon code sur la position indiquée par le vibpusher, suivre à la lettre les consignes radio (PPV, traffic control).",
     modules: ["vibro", "vibpush", "ppv", "bf", "meca"] },
-  { id: "vibpush", g: "vibro", label: "Vibpusher", shift: "Nuit", periode: "18.01 → 04.03", effectif: "1 par flotte",
+  { id: "vibpush", g: "vibro", label: "Vibpusher", shift: "Nuit", periode: "18.01 → 03.03", effectif: "1 par flotte",
     mission: "Chef de flotte à pied : positionne les camions, contrôle obstacles et regards, coordonne chauffeurs, PPV et traffic control, garantit la sécurité autour des vibrateurs.",
     modules: ["vibro", "vibpush", "ppv", "traffic", "bf"] },
-  { id: "ppv", g: "vibro", label: "Opérateur PPV", shift: "Nuit", periode: "18.01 → 04.03", effectif: "1 par flotte",
+  { id: "ppv", g: "vibro", label: "Opérateur PPV", shift: "Nuit", periode: "18.01 → 03.03", effectif: "1 par flotte",
     mission: "Mesurer les vibrations (PPV) près des bâtiments et faire appliquer les seuils en temps réel par radio.",
     modules: ["vibro", "ppv"] },
-  { id: "rabbit", g: "vibro", label: "Rabbit", shift: "Nuit", periode: "18.01 → 04.03", effectif: "1 par flotte",
+  { id: "rabbit", g: "vibro", label: "Rabbit", shift: "Nuit", periode: "18.01 → 03.03", effectif: "1 par flotte",
     mission: "Éclaireur de la flotte : précède les vibrateurs sur le vibpath, vérifie les accès et les points marqués, signale les obstacles au vibpusher.",
     modules: ["vibro", "vibpush", "traffic"] },
-  { id: "tc", g: "vibro", label: "Traffic control", shift: "Nuit", periode: "18.01 → 04.03", effectif: "2 par flotte",
+  { id: "tc", g: "vibro", label: "Traffic control", shift: "Nuit", periode: "18.01 → 03.03", effectif: "2 par flotte",
     mission: "Sécuriser le chantier mobile sur route : palettes, bâtons lumineux, triopans, coordination radio sur la fréquence dédiée.",
     modules: ["traffic", "vibro"] },
-  { id: "chef-nuit", g: "vibro", label: "Chef de nuit", shift: "Nuit", periode: "18.01 → 04.03", effectif: "1",
+  { id: "chef-nuit", g: "vibro", label: "Chef de nuit", shift: "Nuit", periode: "18.01 → 03.03", effectif: "1",
     mission: "Responsable des opérations de nuit : flottes, vibpaths, maintenance, données de la nuit et application des règles HSSE.",
     modules: ["vibro", "vibpush", "ppv", "traffic", "bf", "meca", "data"] },
-  { id: "observer", g: "vibro", label: "Observer", shift: "Nuit", periode: "18.01 → 04.03", effectif: "1",
+  { id: "observer", g: "vibro", label: "Observer", shift: "Nuit", periode: "18.01 → 03.03", effectif: "1",
     mission: "Depuis les bureaux d'Yverdon : suivre en temps réel les camions et les retours vibrateurs (position, force), tenir l'observer log.",
     modules: ["vibro", "ppv", "bf", "data"] },
-  { id: "meca", g: "vibro", label: "Mécanicien", shift: "Jour ou nuit", periode: "04.01 → 06.03 (jour), 18.01 → 04.03 (nuit)", effectif: "2 jour + 2 nuit",
+  { id: "meca", g: "vibro", label: "Mécanicien", shift: "Jour ou nuit", periode: "04.01 → 05.03 (jour), 18.01 → 03.03 (nuit)", effectif: "2 jour + 2 nuit",
     mission: "Maintenir les vibrateurs et véhicules sur les places de stationnement, assurer les pleins selon les procédures.",
     modules: ["meca", "vibro"] },
-  { id: "vibtech", g: "vibro", label: "Vibtech (électronique)", shift: "Nuit", periode: "11.01 → 04.03", effectif: "2",
+  { id: "vibtech", g: "vibro", label: "Vibtech (électronique)", shift: "Nuit", periode: "11.01 → 03.03", effectif: "2",
     mission: "Électroniques Force 3, audit de démarrage des vibrateurs, qualité de la vibration et des retours vibrateurs.",
     modules: ["vibro", "meca", "bf", "data"] },
 
-  { id: "data", g: "office", label: "Data manager / harvesting", shift: "Jour", periode: "18.01 → 06.03", effectif: "2",
+  { id: "data", g: "office", label: "Data manager / harvesting", shift: "Jour", periode: "18.01 → 05.03", effectif: "2",
     mission: "Télécharger, recharger et préparer les capteurs, gérer les données du spread et le stock prêt à déployer.",
     modules: ["data", "nodes", "relayout"] },
-  { id: "qc", g: "office", label: "Data QC", shift: "Jour", periode: "18.01 → 04.03", effectif: "1",
+  { id: "qc", g: "office", label: "Data QC", shift: "Jour", periode: "18.01 → 03.03", effectif: "1",
     mission: "Valider la cohérence des données entre départements, produire les rapports QC quotidiens et les fichiers SPS.",
     modules: ["data", "vibro", "ppv", "topo", "lacustre"] },
   { id: "sig", g: "office", label: "Responsable SIG", shift: "Jour", periode: "04.01 → 17.03", effectif: "1,5",
@@ -124,13 +124,13 @@ APP.POSTES = [
   { id: "hse", g: "office", label: "HSE", shift: "Jour ou nuit", periode: "03.11 → 17.03", effectif: "1 prépa, puis 1 jour + 1 nuit",
     mission: "Inductions, toolbox, suivi des EPI/EPC, des procédures et des incidents pour tous les départements.",
     modules: ["hse", "traffic", "meca", "nodes", "vibro"] },
-  { id: "logistique", g: "office", label: "Logisticien", shift: "Jour", periode: "04.01 → 20.03", effectif: "1",
+  { id: "logistique", g: "office", label: "Logisticien", shift: "Jour", periode: "04.01 → 17.03", effectif: "1",
     mission: "Base de Payerne, véhicules, consommables, EPI, logements de nuit, démobilisation.",
     modules: ["logistique", "nodes"] },
   { id: "permit", g: "office", label: "Permitteur", shift: "Jour (et nuit en permit online)", periode: "tout le projet", effectif: "6 permitteurs terrain",
     mission: "Obtenir et suivre les autorisations des parcelles, accompagner les équipes (permit online), gérer la hotline, les réclamations et les dégâts.",
     modules: ["permit", "nodes", "vibro"] },
-  { id: "mgmt", g: "office", label: "Party chief / Party manager", shift: "Jour", periode: "30.11 → 20.03", effectif: "1 + 2",
+  { id: "mgmt", g: "office", label: "Party chief / Party manager", shift: "Jour", periode: "30.11 → 17.03", effectif: "1 + 2",
     mission: "Piloter l'ensemble des départements, le planning, la relation client et les rapports.",
     modules: ["topo", "nodes", "relayout", "linecheck", "vibro", "vibpush", "ppv", "traffic", "bf", "meca", "data", "permit", "lacustre", "hse", "logistique", "noise"] }
 ];
@@ -208,8 +208,8 @@ APP.PLANNING = {
   pauses: [{ d: "2026-12-21", f: "2027-01-02", t: "Pause de Noël" }],
   jalons: [
     { d: "2026-11-02", t: "Début topo" }, { d: "2026-12-07", t: "Début pose" }, { d: "2027-01-18", t: "Début production" },
-    { d: "2027-01-26", t: "BF Nord" }, { d: "2027-01-31", t: "BF Sud" }, { d: "2027-03-04", t: "Fin des tirs" },
-    { d: "2027-03-06", t: "Fin ramassage" }, { d: "2027-03-20", t: "Fin démob." }
+    { d: "2027-01-26", t: "BF Nord" }, { d: "2027-01-31", t: "BF Sud" }, { d: "2027-03-03", t: "Fin des tirs" },
+    { d: "2027-03-05", t: "Fin ramassage" }, { d: "2027-03-17", t: "Fin démob." }
   ],
   groupes: [
     { t: "Topographie", c: "#3b82c4", rows: [
@@ -217,25 +217,26 @@ APP.PLANNING = {
     ] },
     { t: "Capteurs (spread)", c: "#2f8f83", rows: [
       { l: "Line crew — décembre (5 équipes × 4)", d: "2026-12-07", f: "2026-12-19", n: "20", s: "J", postes: ["linecrew", "topo"], note: "Pose des nodes Geo2X, ≈ 1 200 / jour" },
-      { l: "Line crew — janvier à mars (base)", d: "2027-01-04", f: "2027-03-06", n: "21", s: "J", postes: ["linecrew", "topo"], note: "7 équipes en janvier (pose ≈ 1 680 / jour), 10 équipes dès le 18/01" },
+      { l: "Line crew — janvier à mars (base)", d: "2027-01-04", f: "2027-03-05", n: "21", s: "J", postes: ["linecrew", "topo"], note: "7 équipes en janvier (pose ≈ 1 680 / jour), 10 équipes dès le 18/01" },
       { l: "Line crew — personnel de nuit (04-16/01)", d: "2027-01-04", f: "2027-01-16", n: "7", s: "J", postes: ["vib-driver", "vibpush", "ppv", "rabbit", "tc", "chef-nuit"], note: "Personnel des flottes en line crew avant la production, puis de nuit dès le 18/01" },
-      { l: "Line crew — remplacement des équipes de nuit", d: "2027-01-18", f: "2027-03-06", n: "7", s: "J", postes: ["linecrew"] },
-      { l: "Line crew — renfort production (3 × 4)", d: "2027-01-18", f: "2027-03-06", n: "12", s: "J", postes: ["linecrew"], note: "3 équipes en plus pendant la production (10 équipes)" },
-      { l: "Crew pickup / relayout", d: "2027-01-18", f: "2027-03-04", n: "9", s: "J", postes: ["relayout"], note: "3 équipes de 3, ≈ 400 échanges / jour" },
-      { l: "Line checkers", d: "2027-01-16", f: "2027-03-08", n: "8", s: "J", postes: ["linecheck"], note: "2 chauffeurs + 6 line checkers" },
-      { l: "Search & rescue", d: "2027-01-18", f: "2027-03-06", n: "2", s: "J", postes: ["sr"] },
-      { l: "Noise monitoring", d: "2027-01-18", f: "2027-03-04", n: "2", s: "N", postes: ["noise"], note: "1 chauffeur + 1 monitor" }
+      { l: "Line crew — remplacement des équipes de nuit", d: "2027-01-18", f: "2027-03-05", n: "7", s: "J", postes: ["linecrew"] },
+      { l: "Line crew — renfort production (3 × 4)", d: "2027-01-18", f: "2027-03-05", n: "12", s: "J", postes: ["linecrew"], note: "3 équipes en plus pendant la production (10 équipes)" },
+      { l: "Crew pickup / relayout", d: "2027-01-18", f: "2027-03-03", n: "9", s: "J", postes: ["relayout"], note: "3 équipes de 3, ≈ 400 échanges / jour" },
+      { l: "Line checkers", d: "2027-01-16", f: "2027-03-07", n: "8", s: "J", postes: ["linecheck"], note: "2 chauffeurs + 6 line checkers" },
+      { l: "Search & rescue", d: "2027-01-18", f: "2027-03-05", n: "2", s: "J", postes: ["sr"] },
+      { l: "Noise monitoring", d: "2027-01-18", f: "2027-03-03", n: "2", s: "N", postes: ["noise"], note: "1 chauffeur + 1 monitor" }
     ] },
     { t: "Vibrosismique", c: "#e8862a", rows: [
-      { l: "Vibroseis Mark IV (3 flottes)", d: "2027-01-18", f: "2027-03-04", n: "21", s: "N", postes: ["vib-driver", "vibpush", "ppv", "rabbit", "tc"], note: "Mode BF : mêmes équipes (2 flottes × 3 vibros)" },
-      { l: "Équipe de réserve Mark IV", d: "2027-01-18", f: "2027-03-04", n: "5", s: "N", postes: ["vib-reserve"], note: "Roulements et jours de repos des 3 flottes" },
-      { l: "Chef de nuit", d: "2027-01-18", f: "2027-03-04", n: "1", s: "N", postes: ["chef-nuit"] },
-      { l: "Observer", d: "2027-01-18", f: "2027-03-04", n: "1", s: "N", postes: ["observer"] },
-      { l: "Vibtech (électronique)", d: "2027-01-11", f: "2027-03-04", n: "2", s: "N", postes: ["vibtech"] },
-      { l: "Mécaniciens — jour", d: "2027-01-04", f: "2027-03-06", n: "2", s: "J", postes: ["meca"] },
-      { l: "Mécaniciens — nuit", d: "2027-01-18", f: "2027-03-04", n: "2", s: "N", postes: ["meca"] }
+      { l: "Vibroseis Mark IV (3 flottes)", d: "2027-01-18", f: "2027-03-03", n: "21", s: "N", postes: ["vib-driver", "vibpush", "ppv", "rabbit", "tc"], note: "Mode BF : mêmes équipes (2 flottes × 3 vibros)" },
+      { l: "Équipe de réserve Mark IV", d: "2027-01-18", f: "2027-03-03", n: "5", s: "N", postes: ["vib-reserve"], note: "Roulements et jours de repos des 3 flottes" },
+      { l: "Chef de nuit", d: "2027-01-18", f: "2027-03-03", n: "1", s: "N", postes: ["chef-nuit"] },
+      { l: "Observer", d: "2027-01-18", f: "2027-03-03", n: "1", s: "N", postes: ["observer"] },
+      { l: "Vibtech (électronique)", d: "2027-01-11", f: "2027-03-03", n: "2", s: "N", postes: ["vibtech"] },
+      { l: "Mécaniciens — jour", d: "2027-01-04", f: "2027-03-05", n: "2", s: "J", postes: ["meca"] },
+      { l: "Mécaniciens — nuit", d: "2027-01-18", f: "2027-03-03", n: "2", s: "N", postes: ["meca"] }
     ] },
     { t: "Lacs (sous-traité S3)", c: "#0e7490", rows: [
+      { l: "Mobilisation 1 du lacustre", d: "2026-12-16", f: "2026-12-18", n: "S3", s: "J", postes: ["lacustre"] },
       { l: "Morat — pose des hydrophones", d: "2027-01-04", f: "2027-01-16", n: "S3", s: "J", postes: ["lacustre"] },
       { l: "Airgun — lac de Morat (6 138 tirs)", d: "2027-01-18", f: "2027-01-25", n: "S3", s: "J", postes: ["lacustre"] },
       { l: "Morat — ramassage des hydrophones", d: "2027-01-22", f: "2027-01-29", n: "S3", s: "J", postes: ["lacustre"] },
@@ -244,16 +245,16 @@ APP.PLANNING = {
       { l: "Neuchâtel — ramassage des hydrophones", d: "2027-02-12", f: "2027-02-17", n: "S3", s: "J", postes: ["lacustre"] }
     ] },
     { t: "Management & support", c: "#7a6fbf", rows: [
-      { l: "Party chief", d: "2026-11-30", f: "2027-03-20", n: "1", s: "J", postes: ["mgmt"] },
+      { l: "Party chief", d: "2026-11-30", f: "2027-03-17", n: "1", s: "J", postes: ["mgmt"] },
       { l: "Party manager", d: "2026-11-30", f: "2027-03-17", n: "2", s: "J", postes: ["mgmt"] },
       { l: "Responsable SIG", d: "2027-01-04", f: "2027-03-17", n: "1,5", s: "J", postes: ["sig"] },
-      { l: "Logisticien (base projet)", d: "2027-01-04", f: "2027-03-20", n: "1", s: "J", postes: ["logistique"] },
+      { l: "Logisticien (base projet)", d: "2027-01-04", f: "2027-03-17", n: "1", s: "J", postes: ["logistique"] },
       { l: "HSE — phase préparatoire", d: "2026-11-03", f: "2027-01-17", n: "1", s: "J", postes: ["hse"] },
       { l: "HSE — jour (acquisition)", d: "2027-01-18", f: "2027-03-17", n: "1", s: "J", postes: ["hse"] },
-      { l: "HSE — nuit (acquisition)", d: "2027-01-18", f: "2027-03-04", n: "1", s: "N", postes: ["hse"] },
-      { l: "Data manager / harvesting", d: "2027-01-18", f: "2027-03-06", n: "2", s: "J", postes: ["data"] },
-      { l: "Data QC", d: "2027-01-18", f: "2027-03-04", n: "1", s: "J", postes: ["qc"] },
-      { l: "Démobilisation", d: "2027-03-06", f: "2027-03-20", n: "4", s: "J", postes: ["demob", "logistique"], note: "Base et matériel, du dernier tir + 2 jours au 20/03" }
+      { l: "HSE — nuit (acquisition)", d: "2027-01-18", f: "2027-03-03", n: "1", s: "N", postes: ["hse"] },
+      { l: "Data manager / harvesting", d: "2027-01-18", f: "2027-03-05", n: "2", s: "J", postes: ["data"] },
+      { l: "Data QC", d: "2027-01-18", f: "2027-03-03", n: "1", s: "J", postes: ["qc"] },
+      { l: "Démobilisation", d: "2027-03-05", f: "2027-03-17", n: "4", s: "J", postes: ["demob", "logistique"], note: "Base et matériel, du dernier tir + 2 jours au 17/03" }
     ] }
   ]
 };
@@ -265,7 +266,7 @@ APP.POSTES.splice(2, 0,
     mission: "Préparer le matériel et les audits, planifier les zones de chaque topographe, recevoir et contrôler les données chaque soir, décider des remesures, produire les fichiers validés pour le QC.",
     modules: ["topo", "permit", "data"] });
 APP.POSTES.splice(APP.POSTES.findIndex(function (p) { return p.id === "chef-nuit"; }), 0,
-  { id: "vib-reserve", g: "vibro", label: "Équipe de réserve vibro", shift: "Nuit", periode: "18.01 → 04.03", effectif: "5",
+  { id: "vib-reserve", g: "vibro", label: "Équipe de réserve vibro", shift: "Nuit", periode: "18.01 → 03.03", effectif: "5",
     mission: "Remplacer à tour de rôle chauffeurs, vibpushers, PPV, rabbits et traffic control pendant les repos des 3 flottes : il faut connaître tous les postes de la flotte.",
     modules: ["vibro", "vibpush", "ppv", "traffic", "bf"] });
 APP.POSTES.push(
@@ -275,7 +276,7 @@ APP.POSTES.push(
   { id: "resp-permit", g: "office", label: "Responsable permittage", shift: "Jour", periode: "tout le projet", effectif: "1",
     mission: "Coordonner les permitteurs, planifier leurs zones, tenir l'application et les autorisations à jour, rapporter l'avancement chaque jour et chaque semaine.",
     modules: ["permit", "nodes", "vibro", "data"] },
-  { id: "demob", g: "office", label: "Démobilisation", shift: "Jour", periode: "06.03 → 20.03", effectif: "4",
+  { id: "demob", g: "office", label: "Démobilisation", shift: "Jour", periode: "05.03 → 17.03", effectif: "4",
     mission: "Démonter la base, ramener, contrôler et ranger le matériel après le dernier tir ; Green Team (ramassage des flags et jalons).",
     modules: ["logistique", "nodes"] });
 APP.POSTES.forEach(function (p) {
@@ -294,28 +295,29 @@ APP.PROJET.phases = [
   { t: "Pose des capteurs", d: "2026-12-07", f: "2027-01-16", c: "#2f8f83",
     desc: "Le line crew pose les nodes devant les futures zones de tir ; les hydrophones sont posés sur le lac de Morat et tout le matériel est contrôlé.",
     ev: [
-      { d: "2026-12-07", f: "2026-12-19", t: "Pose des nodes Geo2X, 5 équipes (secteur Morat-Avenches)" },
+      { d: "2026-12-07", f: "2026-12-19", t: "Pose de 10 091 nodes, 5 équipes (secteur Morat-Avenches-Vully)" },
+      { d: "2026-12-16", f: "2026-12-18", t: "Mobilisation 1 du lacustre (S3)" },
       { d: "2026-12-21", f: "2027-01-02", t: "Pause de Noël" },
       { d: "2027-01-04", t: "Reprise de la pose avec 7 équipes, arrivée du matériel lacustre" },
       { d: "2027-01-04", f: "2027-01-16", t: "Pose des hydrophones sur le lac de Morat (S3)" },
       { d: "2027-01-11", f: "2027-01-16", t: "Audits : vibrateurs, canon, capteurs loués" },
       { d: "2027-01-17", t: "Les nodes commencent à enregistrer (18h)" }
     ] },
-  { t: "Production (tirs)", d: "2027-01-18", f: "2027-03-04", c: "#e8862a",
+  { t: "Production (tirs)", d: "2027-01-18", f: "2027-03-03", c: "#e8862a",
     desc: "Les 3 flottes vibrent chaque nuit (6 nuits sur 7) du lac de Morat vers le sud-ouest ; de jour, le line crew pose devant et ramasse derrière, l'airgun tire sur les lacs.",
     ev: [
       { d: "2027-01-18", t: "Première nuit de tirs vibro", star: true },
       { d: "2027-01-18", f: "2027-01-25", t: "Airgun de jour sur le lac de Morat" },
       { d: "2027-01-26", t: "Nuit basse fréquence — zone Nord" },
       { d: "2027-01-31", t: "Nuit basse fréquence — zone Sud" },
-      { d: "2027-02-08", f: "2027-02-12", t: "Airgun de jour sur le lac de Neuchâtel" },
-      { d: "2027-03-04", t: "Dernière nuit de tirs (prévisionnel)", star: true }
+      { d: "2027-02-08", f: "2027-02-13", t: "Airgun de jour sur le lac de Neuchâtel" },
+      { d: "2027-03-03", t: "Dernière nuit de tirs (prévisionnel)", star: true }
     ] },
-  { t: "Ramassage et démobilisation", d: "2027-03-04", f: "2027-03-20", c: "#7a6fbf",
+  { t: "Ramassage et démobilisation", d: "2027-03-03", f: "2027-03-17", c: "#7a6fbf",
     desc: "Derniers capteurs ramassés et téléchargés, puis la base et le matériel sont démontés ; la Green Team retire flags et jalons.",
     ev: [
-      { d: "2027-03-06", t: "Fin du ramassage des capteurs" },
-      { d: "2027-03-20", t: "Fin de la démobilisation" }
+      { d: "2027-03-05", t: "Fin du ramassage des capteurs" },
+      { d: "2027-03-17", t: "Fin de la démobilisation" }
     ] },
   { t: "Livraison des données", d: "2027-03-31", c: "#14232b",
     desc: "Les données terrain validées sont livrées au client, avant le rapport final.",

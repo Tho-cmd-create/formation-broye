@@ -61,7 +61,7 @@ APP.QUIZ_IMG = {
     { img: "img/essais_2d.jpg", q: "Que représente cette image ?", a: ["Une section sismique : l'image du sous-sol obtenue après traitement", "Le planning des flottes", "Un relevé GPS", "Le bruit enregistré par un node"], c: 0, why: "C'est le résultat des essais 2D : chaque trait est une couche géologique." }
   ],
   planning: [
-    { img: "img/pob.jpg", q: "D'après ce graphique des effectifs, quand le projet compte-t-il le plus de monde ?", a: ["Pendant la production, de mi-janvier à début mars", "En novembre", "En décembre", "Après le 20 mars"], c: 0, why: "≈ 105 personnes : environ 70 de jour (bleu) et 35 de nuit (rouge)." }
+    { img: "img/pob.jpg", q: "D'après ce graphique des effectifs, quand le projet compte-t-il le plus de monde ?", a: ["Pendant la production, de mi-janvier à début mars", "En novembre", "En décembre", "Après le 17 mars"], c: 0, why: "≈ 105 personnes : environ 70 de jour (bleu) et 35 de nuit (rouge)." }
   ],
   securite: [
     { img: "img/gilet_dos.jpg", q: "Ce vêtement haute visibilité…", a: ["est fourni par le projet", "doit être acheté par chacun", "n'est porté que la nuit", "est facultatif en forêt"], c: 0, why: "Haute visibilité, gants, protections auditives et frontales sont fournis ; pas les chaussures." },
@@ -77,6 +77,9 @@ APP.QUIZ_IMG = {
     { img: "svg:gabarit", q: "Une branche entre dans le gabarit (cercle rouge) sur le chemin d'accès à une source. Que faites-vous ?", a: ["J'implante et j'envoie un message ÉLAGAGE", "Je skippe le point", "Je coupe la branche moi-même", "Je n'implante pas et ne dis rien"], c: 0, why: "Passable après élagage : implanter + message élagage avec photo." }
   ],
   nodes: [
+    { img: "img/pose_ko_envers.jpg", q: "Ce node est-il bien posé ?", a: ["Non : il est à l'envers", "Oui, il est dans la cible", "Oui, l'orange se voit mieux", "Non, il faudrait une embase"], c: 0, why: "Dans la cible ne suffit pas : un node à l'envers ne mesure rien d'utile. On le reprend." },
+    { img: "img/pose_ko_tilt.jpg", q: "Ce node est-il bien posé ?", a: ["Non : il est penché (tilt)", "Oui, il est dans la cible", "Oui, il est assez enfoncé", "Non, il est trop enfoncé"], c: 0, why: "Le node doit être bien vertical et parfaitement couplé au sol." },
+    { img: "img/pose_ok_cible.jpg", q: "Ce node est-il bien posé ?", a: ["Oui : vertical, enfoncé, dans la cible", "Non : il est trop visible", "Non : il faut un flag sur chaque point", "Non : il faut le poser à plat"], c: 0, why: "Vertical, bien couplé, discret et dans le cercle de spray." },
     { img: "img/stryde.jpg", q: "Qu'est-ce que cet objet ?", a: ["Un node Stryde (capteur sismique)", "Une balise GPS de chantier", "Un appareil PPV", "Un piquet de topographe"], c: 0, why: "150 g, 1 composante, ≈ 28 jours de batterie." },
     { img: "img/stryde.jpg", q: "Ce node doit-il rester posé sur le sol comme ça s'il peut être enfoncé ?", a: ["Non, on l'enfonce à nu pour un bon couplage", "Oui, posé à plat suffit", "Oui, c'est mieux pour le GPS", "Non, il faut le coucher dans l'herbe"], c: 0, why: "Enfoncé à nu = meilleure solution. Pas d'embase sur ce projet." }
   ],

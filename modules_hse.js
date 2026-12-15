@@ -194,7 +194,14 @@ APP.MODULES = APP.MODULES || {};
           <li><b>OFROU</b> : aucun VP à moins de 10 m des ouvrages autoroutiers. <b>CFF</b> : consignes spécifiques près des voies.</li>
           <li><b>Aérodrome de Payerne</b> et <b>Grande Cariçaie</b> : accès sur <b>autorisation nominative</b> uniquement.</li>
           <li>Toujours respecter le permittage : <b>zones NO GO, refus, consignes d'accès</b>. En cas de doute, on ne rentre pas et on appelle.</li>
-        </ul>` },
+        </ul>
+        <h4>Batraciens et biodiversité</h4>
+        <p>Les sites de reproduction des batraciens et les zones S1 de protection des eaux, transmis par les biologistes d'<b>Ecoscan</b>, sont <b>déjà sortis du plan de tir</b> : aucun point n'est vibré dans un site ni à moins de <b>50 m</b> (80 points supprimés). En fin de production, les premières nuits douces et humides, les batraciens rejoignent leurs sites de reproduction : on peut en croiser sur les routes et les chemins.</p>
+        <div class="figs"><figure class="fig"><img src="img/bio_zoom50m.jpg" alt="" loading="lazy"><figcaption>Exemple réel du plan : site de batraciens (vert), zone de 50 m (pointillés). Croix orange = points supprimés, points gris = points conservés.</figcaption></figure></div>
+        <div class="callout"><b>Deux consignes pour toutes les équipes</b><br>1. Animal <b>sur la route</b> : avec des gants, on lui fait traverser la route. <b>Hors de la route</b> (chemin, fossé) : on ne le touche pas.<br>2. On fait une <b>photo</b> et on l'envoie <b>avec la localisation</b> au chef de nuit (de jour, à son chef d'équipe), qui transmet aux biologistes.</div>
+        <p>On ne vous demande pas de reconnaître l'espèce : ce sont les biologistes qui l'identifient sur la photo. Les plus fréquentes dans la zone : grenouille rousse, crapaud commun, triton alpestre, grenouilles vertes, crapaud calamite, triton palmé, sonneur à ventre jaune.</p>
+        <div class="figs row compact"><figure class="fig"><img src="img/bio_crapauds.jpg" alt="" loading="lazy"><figcaption>Crapauds en couple, sur la route.</figcaption></figure><figure class="fig"><img src="img/bio_grenouille.jpg" alt="" loading="lazy"><figcaption>Grenouille sur un chemin gravillonné.</figcaption></figure><figure class="fig"><img src="img/bio_fosse.jpg" alt="" loading="lazy"><figcaption>Crapaud dans un fossé en eau : on ne le touche pas.</figcaption></figure><figure class="fig"><img src="img/bio_triton.jpg" alt="" loading="lazy"><figcaption>Triton sur l'enrobé.</figcaption></figure><figure class="fig"><img src="img/bio_orvet.jpg" alt="" loading="lazy"><figcaption>Orvet en lisière.</figcaption></figure></div>
+        <p class="small muted">Photos prises de nuit par les équipes d'un autre chantier GTGI.</p>` },
 
       { id: "sec-9", title: "Signaler : observations et incidents", min: 3, html: `
         <p>Tout le monde est encouragé à remonter ce qu'il observe, <b>en négatif comme en positif</b> : amélioration, anomalie, presqu'accident, accident.</p>
@@ -207,6 +214,9 @@ APP.MODULES = APP.MODULES || {};
         ${one(fig("img/hse_carte_obs.jpg", "Carte d'amélioration continue : type d'observation, phase, secteur concerné, puis description de l'événement."))}` }
     ],
     quiz: [
+      { q: "De nuit, un crapaud est au milieu de la route :", a: ["Avec des gants, je lui fais traverser la route, puis photo et position au chef de nuit", "Je le laisse, ce n'est pas mon travail", "Je le ramène à la base", "Je l'attrape à mains nues et je le pose dans le fossé"], c: 0, why: "Sur la route : on le fait traverser avec des gants. Puis photo + localisation au chef de nuit." },
+      { q: "Un triton dans un fossé, au bord du chemin :", a: ["Je ne le touche pas : photo et localisation au chef", "Je le déplace dans le champ", "Je l'attrape pour reconnaître l'espèce", "Je ne fais rien et je n'en parle pas"], c: 0, why: "Hors de la route, on ne touche pas. L'identification est faite par les biologistes sur la photo." },
+      { q: "Un point source tombe à 30 m d'un site de reproduction des batraciens :", a: ["Il n'existe plus : les points à moins de 50 m sont supprimés du plan", "On le vibre à force réduite", "On le vibre seulement de jour", "On le vibre si personne ne voit d'animal"], c: 0, why: "Aucun point dans un site ni à moins de 50 m : 80 points supprimés avant la production." },
       { q: "Quel est le risque majeur du projet selon le plan HSSE ?", a: ["Travailler sur et à côté des routes ouvertes à la circulation", "Les vibrations dans les bâtiments", "Le froid", "La perte de matériel"], c: 0, why: "La circulation ne peut pas être coupée : signalisation, haute visibilité classe 3 et personnel renforcé." },
       { q: "Une tâche vous paraît dangereuse. Que faites-vous ?", a: ["Je l'interromps : j'en ai le droit à tout moment, puis on analyse avec les responsables", "Je la termine vite", "Je la fais si mon collègue est d'accord", "J'attends la fin de la semaine pour en parler"], c: 0, why: "Droit d'arrêt rappelé dans le PHSSE." },
       { q: "Vous refusez un contrôle d'alcoolémie ou de drogue :", a: ["C'est considéré comme un contrôle positif", "Rien ne se passe", "On le refait le lendemain", "C'est autorisé si on n'a pas conduit"], c: 0, why: "IN 230 : refus = positif." },
@@ -334,6 +344,8 @@ APP.MODULES = APP.MODULES || {};
         </ul>
         <h4>Les vibpaths</h4>
         <p>Chaque nuit, la carte de cheminement donne les points à tirer et les <b>informations de sécurité</b> : limites de hauteur et de tonnage, points de retournement, passages difficiles, barrières et comment les ouvrir. Le HSE y ajoute chaque soir une <b>liste de rappel</b> (passages à niveau, routes à fort trafic, plans de signalisation).</p>
+        <h4>Batraciens sur les routes</h4>
+        <p>En fin de production, les nuits douces et humides, crapauds, grenouilles et tritons traversent les routes. Animal <b>sur la route</b> : avec des gants, on lui fait traverser. <b>Hors de la route</b> : on ne le touche pas. Dans tous les cas : <b>photo + localisation au chef de nuit</b>, qui transmet aux biologistes (voir le module Sécurité).</p>
         ${one(fig("img/hse_vibpath.jpg", "Exemple de vibpath (autre projet) : chaque tronçon et chaque consigne sont géoréférencés."))}` }
     ],
     quiz: [

@@ -31,25 +31,31 @@ window.APP = window.APP || {};
       { id: "ess-risk", icon: "shield", color: "#d64545", title: "Risk report : signaler pour progresser", html: `
         <div class="ess-split">
           <div>
-            <p><b>Tout le monde signale, tous les jours</b> : ce qui est dangereux, ce qui a failli mal tourner, et aussi ce qui peut être amélioré. Chaque report entre dans le registre d'actions et il est suivi jusqu'à sa résolution.</p>
+            <p><b>Tout le monde signale, tous les jours</b> : ce qui est dangereux, ce qui a failli mal tourner, et aussi ce qui peut être amélioré. <b>Tout de suite, avec une photo.</b> Chaque report entre dans le registre d'actions de GTGI et il est suivi jusqu'à sa résolution.</p>
             <div class="ess-key"><a class="btn" href="https://hsereport.geo2x.com" target="_blank" rel="noopener">Ouvrir hsereport.geo2x.com</a></div>
-            <p class="small">À mettre en favori sur son téléphone. Une carte d'amélioration continue papier fait aussi l'affaire.</p>
+            <p class="small">À mettre en favori sur son téléphone (boutons FR / EN en haut du formulaire). Une carte d'amélioration continue papier fait aussi l'affaire.</p>
           </div>
           <figure class="ess-qr"><img src="img/qr_riskreport.png" alt=""><figcaption>Scanner pour ouvrir</figcaption></figure>
         </div>
+        <p>7 types d'observation dans l'appli :</p>
         <table class="tbl small">
-          <tr><th>Type</th><th>Exemple</th></tr>
-          <tr><td><b>Amélioration</b></td><td>un meilleur rangement des racks dans le véhicule</td></tr>
-          <tr><td><b>Anomalie</b></td><td>triopan manquant, rack abîmé, jerrican qui fuit</td></tr>
-          <tr><td><b>Presqu'accident</b></td><td>une voiture frôle un équipier en bord de route</td></tr>
-          <tr><td><b>Accident</b></td><td>d'abord sécuriser et alerter, prévenir le chef tout de suite, <b>puis</b> faire le report</td></tr>
+          <tr><th>Type</th><th>C'est quoi ?</th><th>Exemple</th></tr>
+          <tr><td><b>Amélioration</b></td><td>une idée, une bonne pratique à partager</td><td>un meilleur rangement des racks dans le véhicule</td></tr>
+          <tr><td><b>Anomalie</b></td><td>une situation ou un matériel non conforme</td><td>triopan manquant, rack abîmé, jerrican qui fuit</td></tr>
+          <tr><td><b>Accident évité de justesse</b> · <b>Incident évité de justesse</b></td><td>ça aurait pu blesser, casser ou polluer</td><td>une voiture frôle un équipier en bord de route</td></tr>
+          <tr><td><b>Accident</b></td><td>une personne blessée, accident de la route</td><td></td></tr>
+          <tr><td><b>Incident</b></td><td>dégât, panne, vol, sans blessé</td><td></td></tr>
+          <tr><td><b>Incident environnemental</b></td><td>fuite, pollution</td><td></td></tr>
         </table>
+        <p><b>Accident ou incident : d'abord sécuriser et alerter, prévenir le chef, puis faire le report.</b></p>
+        <h4>Comment faire ? 4 étapes</h4>
         <ol>
-          <li>Ouvrir l'appli (ou prendre une carte papier).</li>
-          <li>Décrire : type, phase, secteur, ce qui s'est passé (où, quand, quoi), action prise sur le moment.</li>
-          <li>Si une action corrective est nécessaire : la proposer, avec son importance et son délai.</li>
-          <li>Envoyer : le responsable HSSE l'inscrit au registre, suit l'action, et le retour se fait en toolbox.</li>
+          <li>Ouvrir hsereport.geo2x.com (ou prendre une carte papier).</li>
+          <li><b>Projet</b> : son nom, projet <b>124030-SGE-Broye</b>, site, chef de mission, date ; puis la source de l'observation, le type, la phase et le ou les départements concernés.</li>
+          <li><b>Décrire</b> l'événement le plus précisément possible (<b>jusqu'à 5 photos</b>) et les actions correctives prises sur le moment.</li>
+          <li><b>Option</b> : suggérer des actions correctives à faire ensuite, avec leur importance et leur délai (de « basse, dans l'année » à « très haute, dans la journée »), puis <b>envoyer</b>. Le responsable HSSE l'inscrit au registre, suit l'action, et le retour se fait en toolbox.</li>
         </ol>
+        <div class="figs row compact"><figure class="fig"><img src="img/rr_form_1.jpg" alt="" loading="lazy"><figcaption>Le formulaire (version FR) : projet, source et type d'observation.</figcaption></figure><figure class="fig"><img src="img/rr_form_2.jpg" alt="" loading="lazy"><figcaption>Phase et département(s) concerné(s).</figcaption></figure><figure class="fig"><img src="img/rr_form_3.jpg" alt="" loading="lazy"><figcaption>Description de l'événement, photos et action prise.</figcaption></figure><figure class="fig"><img src="img/rr_form_4.jpg" alt="" loading="lazy"><figcaption>Suivi : importance × délai et correction proposée.</figcaption></figure></div>
         <div class="callout">Signaler n'est pas dénoncer : on corrige une situation, pas une personne. Un presqu'accident signalé aujourd'hui, c'est un accident évité demain.</div>` },
 
       { id: "ess-base", icon: "pin", color: "#2f8f83", title: "Base de Payerne : plan et règles", html: `
@@ -80,14 +86,33 @@ window.APP = window.APP || {};
         <p><b>Uniquement devant l'entrée du bureau.</b> Formellement interdit sur le reste du site.</p>` },
 
       { id: "ess-jour", icon: "calendar", color: "#e8862a", title: "Ma journée type (équipes de jour)", html: `
+        <p><b>7h30 – 17h30</b>, 1 h de pause incluse. Départ et retour : base de Payerne.</p>
         <table class="tbl small">
-          <tr><td><b>7h30</b></td><td>À la base de Payerne : toolbox sécurité, chargement (nodes, GPS, consommables), log matériel rempli par le chef d'équipe.</td></tr>
-          <tr><td><b>Journée</b></td><td>Suivre le programme de l'équipe (KMZ reçu la veille), respecter le permittage. Pause de midi : 1 h.</td></tr>
-          <tr><td><b>Avant de rentrer</b></td><td><b>Envoyer les fichiers GPS et les rapports de déploiement depuis le terrain</b>, le plus tôt possible, et l'annoncer sur le groupe (n° d'équipe, nombre de fichiers, nom du GPS).</td></tr>
-          <tr><td><b>17h00</b></td><td>Retour à la base : déchargement, matériel de valeur retiré des véhicules, <b>mise en charge</b> (scanneurs, radios, contrôleurs, batteries GPS), consommables du lendemain.</td></tr>
-          <tr><td><b>Le soir</b></td><td><b>Timetracking</b>, carnet de bord du véhicule, tickets de carburant et de parking au bureau, déchets triés. Panne ou témoin allumé : prévenir.</td></tr>
+          <tr><td><b>7h30</b></td><td>À la base de Payerne : toolbox sécurité, chargement (nodes, GPS, consommables), log matériel rempli par le chef d'équipe. <b>Tour du véhicule</b> avant de partir.</td></tr>
+          <tr><td><b>Journée</b></td><td>Suivre le programme de l'équipe (reçu la veille), respecter le permittage. Pause de midi : 1 h.</td></tr>
+          <tr><td><b>Avant 17h</b></td><td><b>Envoyer les fichiers GPS et les rapports de déploiement Stryde</b> depuis le terrain et l'annoncer sur le groupe de la pose. Points non posés ou déplacés : les signaler au chef.</td></tr>
+          <tr><td><b>17h00</b></td><td>Retour à la base, tour du véhicule, déchargement, <b>mise en charge</b>.</td></tr>
+          <tr><td><b>17h30</b></td><td>Fin de journée, une fois les consignes du soir faites.</td></tr>
         </table>
-        <p class="small">3 radios par équipe : fragiles et chères. Flyers avec le numéro de la hotline pour les habitants et les curieux. Propriétaire ou question de permittage : le <b>Permit on-line</b>.</p>` },
+        <h4>Les consignes du soir (Layout)</h4>
+        <ul class="checklist">
+          <li>Navigator : <b>Settings &gt; Data &gt; Export</b> (« Clear Data » coché).</li>
+          <li>Tablette Stryde connectée à un hotspot, ouvrir <b>AutoSync</b> → bouton « Sync ».</li>
+          <li>EMLID : <b>exporter les données</b> en sauvegarde.</li>
+          <li>GPS, contrôleur, INIT et tablette <b>branchés</b> ; scanneurs, radios et batteries GPS en charge. Vérifier que tout charge.</li>
+          <li>Racks Stryde vides <b>complétés (9 rangées)</b> et rangés. Matériel de valeur retiré des véhicules.</li>
+          <li>Véhicule <b>propre et vide</b>, déchets triés ; carnet de bord rempli ; tickets de carburant et de parking au bureau.</li>
+          <li>Véhicule garé sur le parking de la base, <b>clés dans la boîte à clés</b>.</li>
+          <li><b>Timetracking</b> rempli.</li>
+        </ul>
+        <h4>Les véhicules</h4>
+        <ul>
+          <li><b>Tour du véhicule</b> pour contrôle avant de partir et en rentrant.</li>
+          <li><b>Manœuvre accompagnée</b> : quelqu'un guide la marche arrière.</li>
+          <li><b>Interdit de fumer dans les véhicules.</b></li>
+          <li>Carnet de bord rempli <b>chaque jour et à chaque changement de chauffeur</b>. Panne, témoin allumé, bruit suspect : prévenir.</li>
+        </ul>
+        <p class="small">3 radios par équipe : fragiles et chères. Le soir, le bureau traite les données, contrôle la production et envoie le programme du lendemain à chaque équipe. Flyers avec le numéro de la hotline pour les habitants et les curieux.</p>` },
 
       { id: "ess-urg", icon: "phone", color: "#b91c1c", title: "Urgences", html: `
         <div data-widget="urgences"></div>

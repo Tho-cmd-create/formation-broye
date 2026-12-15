@@ -170,6 +170,9 @@ APP.MODULES.nodes = {
         <figure class="fig"><img src="img/lc_barre_4.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
         <figure class="fig"><img src="img/lc_barre_7.jpg" alt="" loading="lazy"><figcaption>Node enterré à la barre à mine.</figcaption></figure>
       </div>
+      <h4>Bien posé ou mal posé ?</h4>
+      <p>Le cercle au spray bleu est la <b>cible</b>. Un node bien posé est <b>vertical</b>, <b>à l'endroit</b>, bien enfoncé et <b>dans la cible</b>. Penché (tilt), à l'envers ou hors de la cible : on le reprend.</p>
+      <div class="figs row compact"><figure class="fig"><img src="img/pose_ok_cible.jpg" alt="" loading="lazy"><figcaption>Bien planté, dans la cible.</figcaption></figure><figure class="fig"><img src="img/pose_ok_horscible.jpg" alt="" loading="lazy"><figcaption>Bien planté, mais hors de la cible.</figcaption></figure><figure class="fig"><img src="img/pose_ko_tilt.jpg" alt="" loading="lazy"><figcaption>Mal planté : dans la cible mais penché (tilt).</figcaption></figure><figure class="fig"><img src="img/pose_ko_envers.jpg" alt="" loading="lazy"><figcaption>Mal planté : dans la cible mais à l'envers.</figcaption></figure><figure class="fig"><img src="img/pose_ko_hors_tilt.jpg" alt="" loading="lazy"><figcaption>Mal planté : hors de la cible et couché.</figcaption></figure><figure class="fig"><img src="img/pose_ko_hors.jpg" alt="" loading="lazy"><figcaption>Mal planté : hors de la cible.</figcaption></figure></div>
       <h4>Déplacer un point</h4>
       <p>On peut décaler un point jusqu'à <b>5 m en inline</b> et <b>10 m en crossline</b>. Au-delà, on l'<b>annonce au chef sur le groupe</b> avant de poser.</p>
       <h4>En ville</h4>
@@ -261,7 +264,7 @@ APP.MODULES.linecheck = {
         <li>Capteur à déplacer de <b>plus de 2 m</b> : nouvelle position prise au GPS par un topographe.</li>
         <li>Un listing quotidien des impacts oriente les tournées vers les zones les plus touchées.</li>
       </ul>
-      <p class="muted">8 personnes : 2 chauffeurs + 6 line checkers, du 16.01 au 08.03.</p>` },
+      <p class="muted">8 personnes : 2 chauffeurs + 6 line checkers, du 16.01 au 07.03.</p>` },
     { id: "lc-2", title: "Search & rescue", min: 3, html: `
       <ul>
         <li>Pendant le roll-along et au ramassage, le système Stryde et les contrôles croisés signalent les <b>capteurs manquants</b>.</li>
@@ -671,7 +674,7 @@ APP.MODULES.lacustre = {
     { id: "lac-1", title: "Airgun et hydrophones", min: 3, html: `
       <ul>
         <li><b>Lac de Morat</b> : 6 138 tirs, 710 hydrophones — airgun du <b>18 au 25/01</b>.</li>
-        <li><b>Lac de Neuchâtel</b> : 4 023 tirs, 586 hydrophones — airgun du <b>08 au 12/02</b>.</li>
+        <li><b>Lac de Neuchâtel</b> : 4 023 tirs, 586 hydrophones — airgun du <b>08 au 13/02</b>.</li>
         <li>Tirs <b>de jour</b>, environ <b>1 000 par jour</b> ; interligne 180 m, intertir 10 m. Hydrophones : interligne 280 m, intertrace 60 m.</li>
         <li>Les hydrophones sont posés d'abord à Morat (avant le 18/01), puis <b>transférés</b> vers Neuchâtel au fil de leur libération.</li>
         <li>Bases : <b>Vully-les-Lacs</b> (Morat) et <b>Estavayer-le-Lac</b> (Neuchâtel).</li>
@@ -733,11 +736,11 @@ APP.MODULES.logistique = {
       </table>
       <h4>Consommables à suivre</h4>
       <p>Flags et sprays bleus / rouges, sucettes (parcelles avec animaux), jalons, rubalise ; spikes ; signalisation (triopans, palettes, bâtons lumineux) ; EPI fournis ; carburant (citerne homologuée).</p>
-      <p>Démobilisation de la base et du matériel jusqu'au <b>20/03</b>.</p>` }
+      <p>Démobilisation de la base et du matériel jusqu'au <b>17/03</b>.</p>` }
   ],
   quiz: [
     { q: "Pourquoi loger le personnel de nuit dans la zone ?", a: ["Éviter les longs trajets en fin de nuit", "C'est moins cher", "Pour le permittage", "Ce n'est pas prévu"], c: 0, why: "Sécurité routière après la nuit." },
     { q: "Combien de véhicules line crew ?", a: ["10, un par équipe", "3", "20", "1"], c: 0, why: "Un par équipe en production." },
-    { q: "Jusqu'à quand dure la démobilisation ?", a: ["20 mars", "4 mars", "31 décembre", "30 avril"], c: 0, why: "Fin de démobilisation le 20/03." }
+    { q: "Jusqu'à quand dure la démobilisation ?", a: ["17 mars", "3 mars", "31 décembre", "30 avril"], c: 0, why: "Fin de démobilisation le 17/03." }
   ]
 };
