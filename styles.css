@@ -469,3 +469,4 @@ body.page-carte .main{max-width:none}
 ul.checklist{list-style:none;padding-left:0}
 ul.checklist li{position:relative;padding-left:28px;margin:6px 0}
 ul.checklist li::before{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border:2px solid #2f8f83;border-radius:4px}
+.sw-permit{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid #64748b;margin-right:8px;vertical-align:-2px}
